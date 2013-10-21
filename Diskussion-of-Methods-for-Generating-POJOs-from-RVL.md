@@ -22,7 +22,9 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 
 ### code generation tools
 [2] http://semanticweb.org/wiki/RDFReactor
+
 [3] http://projects.semwebcentral.org/projects/kazuki/
+
 [4] http://www.incunabulum.de/projects/it/owl2java
 
 ### other software and related projects
