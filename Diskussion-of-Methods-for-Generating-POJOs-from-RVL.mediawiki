@@ -1,6 +1,6 @@
 # inquiry
 
-http://answers.semanticweb.com/questions/859/best-way-to-convert-rdfxml-file-to-pojos 
+
 
 [1] mentions different tools for code generation: 
 * RDFReactor (last contribution June 2013) [2]
@@ -12,13 +12,13 @@ skimming through the sites I found [2] and [4] most promising. I'll look into th
 
 ## Similar implementations
 Other RDF-based-vocabularies could serve as ispiration for an implementation of RVL:
-* Fresnel
+* Fresnel (a language for structuring graphs into tree-shaped documents and styling them)
 ** JFresnel (Java) [5]
 ** others: ? 
 
-***
 ### sites, blogs
 [1] http://semanticweb.com/binding-java-objects-to-rdf_b10682
+[1b] http://answers.semanticweb.com/questions/859/best-way-to-convert-rdfxml-file-to-pojos 
 
 ### code generation tools
 [2] http://semanticweb.org/wiki/RDFReactor
