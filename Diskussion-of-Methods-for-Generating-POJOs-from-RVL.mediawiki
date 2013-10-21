@@ -29,5 +29,7 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 
 [4] http://www.incunabulum.de/projects/it/owl2java
 
+[6] http://jena.apache.org/documentation/tools/schemagen.html 
+
 == other software and related projects ==
 [5] http://jfresnel.gforge.inria.fr/doc.html
