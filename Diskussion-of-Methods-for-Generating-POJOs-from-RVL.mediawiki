@@ -9,7 +9,7 @@
 
 skimming through the sites I found [2] and [4] most promising. I'll look into these. Further research concerning code generation tools rendered JAXB as not feasible for our project. - Falk
 
-==Jena schemagen==
+==Jena schemagen [6] ==
 Only provides static constants for a vocabulary bundled in a single class. Many options to configure. Can  be used with maven.
 
 
