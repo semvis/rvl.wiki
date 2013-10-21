@@ -12,6 +12,8 @@ skimming through the sites I found [2] and [4] most promising. I'll look into th
 ==Jena schemagen [6] ==
 Only provides static constants for a vocabulary bundled in a single class. Many options to configure. Can  be used with maven.
 
+==Principle of using Wrappers==
+Create Java-Classes for frequently used Ontology-Classes and wrap Individuals with convenience methods: http://www.langegger.at/content/mapping-between-rdf-and-java-objects-with-jena 
 
 = Similar implementations =
 Other RDF-based-vocabularies could serve as ispiration for an implementation of RVL:
