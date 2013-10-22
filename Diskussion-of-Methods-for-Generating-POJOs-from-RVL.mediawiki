@@ -7,7 +7,7 @@
 * Kazuki (last update August 2007) [3]
 * OWL2JAVA [4]
 * sapphire [7] (paper)
-* Empire (presentation from 2010, please check) http://de.slideshare.net/candp/sem-tech-empirepresentation2
+* Empire (presentation from 2010, please check) http://de.slideshare.net/candp/sem-tech-empirepresentation2 , http://weblog.clarkparsia.com/2010/05/07/rdf-for-fun-and-profit-using-empire
 * JenaBeans (only usable the other way round - for persisting as RDF) [10]
 * Comparison of rdf 2 java tools by the "Tripresso" interest group [1d]
 
