@@ -51,3 +51,4 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 
 == other software and related projects ==
 [5] http://jfresnel.gforge.inria.fr/doc.html
+[11] RDF2GO - Abtraction Layer Java/Sesame/Jena http://rdf2go.semweb4j.org
