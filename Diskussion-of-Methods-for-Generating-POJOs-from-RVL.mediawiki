@@ -7,6 +7,7 @@
 * Kazuki (last update August 2007) [3]
 * OWL2JAVA [4]
 * sapphire [7] (paper)
+* Comparison of rdf 2 java tools by the "Tripresso" interest group [8]
 
 skimming through the sites I found [2] and [4] most promising. I'll look into these. Further research concerning code generation tools rendered JAXB as not feasible for our project. - Falk
 
