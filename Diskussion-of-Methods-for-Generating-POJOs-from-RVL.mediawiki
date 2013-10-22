@@ -27,7 +27,7 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 == sites, blogs ==
 [1] http://semanticweb.com/binding-java-objects-to-rdf_b10682
 [1b] http://answers.semanticweb.com/questions/859/best-way-to-convert-rdfxml-file-to-pojos 
-
+[1c] http://stackoverflow.com/questions/3406639/creating-java-classes-from-ontology/3421944#3421944
 == code generation tools ==
 [2] http://semanticweb.org/wiki/RDFReactor
 
