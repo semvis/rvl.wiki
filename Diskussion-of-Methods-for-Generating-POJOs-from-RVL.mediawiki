@@ -3,7 +3,7 @@
 
 
 [1] mentions different tools for code generation: 
-* RDFReactor (last contribution June 2013) [2]
+* RDFReactor (last contribution June 2013) [2] (Jan: looks good, uses [11] so independnet of Jena/sesame)
 * Kazuki (last update August 2007) [3]
 * OWL2JAVA [4]
 * sapphire [7] (paper)
