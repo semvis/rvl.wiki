@@ -7,7 +7,10 @@
 * Kazuki (last update August 2007) [3]
 * OWL2JAVA [4]
 * sapphire [7] (paper)
+* Empire (presentation from 2010, please check) http://de.slideshare.net/candp/sem-tech-empirepresentation2
+* JenaBeans (only usable the other way round - for persisting as RDF) [10]
 * Comparison of rdf 2 java tools by the "Tripresso" interest group [1d]
+
 
 skimming through the sites I found [2] and [4] most promising. I'll look into these. Further research concerning code generation tools rendered JAXB as not feasible for our project. - Falk
 
@@ -42,6 +45,8 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 [7] http://graemestevenson.com/papers/stevenson2011sapphire.pdf
 
 [8] http://jrdf.sourceforge.net/ (don't support OWL)
+
+[10] http://code.google.com/p/jenabean/
 
 == other software and related projects ==
 [5] http://jfresnel.gforge.inria.fr/doc.html
