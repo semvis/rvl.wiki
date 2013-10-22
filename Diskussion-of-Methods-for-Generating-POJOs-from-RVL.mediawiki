@@ -39,5 +39,6 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 
 [7] http://graemestevenson.com/papers/stevenson2011sapphire.pdf
 
+[8] http://jrdf.sourceforge.net/
 == other software and related projects ==
 [5] http://jfresnel.gforge.inria.fr/doc.html
