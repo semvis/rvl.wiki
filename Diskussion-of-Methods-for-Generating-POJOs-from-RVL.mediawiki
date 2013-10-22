@@ -6,6 +6,7 @@
 * RDFReactor (last contribution June 2013) [2]
 * Kazuki (last update August 2007) [3]
 * OWL2JAVA [4]
+* sapphire [7] (paper)
 
 skimming through the sites I found [2] and [4] most promising. I'll look into these. Further research concerning code generation tools rendered JAXB as not feasible for our project. - Falk
 
@@ -35,6 +36,8 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 [4] http://www.incunabulum.de/projects/it/owl2java
 
 [6] http://jena.apache.org/documentation/tools/schemagen.html 
+
+[7] http://graemestevenson.com/papers/stevenson2011sapphire.pdf
 
 == other software and related projects ==
 [5] http://jfresnel.gforge.inria.fr/doc.html
