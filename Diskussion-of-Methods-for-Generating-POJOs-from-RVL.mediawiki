@@ -7,7 +7,7 @@
 * Kazuki (last update August 2007) [3]
 * OWL2JAVA [4]
 * sapphire [7] (paper)
-* Comparison of rdf 2 java tools by the "Tripresso" interest group [8]
+* Comparison of rdf 2 java tools by the "Tripresso" interest group [1d]
 
 skimming through the sites I found [2] and [4] most promising. I'll look into these. Further research concerning code generation tools rendered JAXB as not feasible for our project. - Falk
 
@@ -29,6 +29,7 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 [1] http://semanticweb.com/binding-java-objects-to-rdf_b10682
 [1b] http://answers.semanticweb.com/questions/859/best-way-to-convert-rdfxml-file-to-pojos 
 [1c] http://stackoverflow.com/questions/3406639/creating-java-classes-from-ontology/3421944#3421944
+[1d] http://semanticweb.org/wiki/Tripresso#Java_tools
 == code generation tools ==
 [2] http://semanticweb.org/wiki/RDFReactor
 
@@ -41,5 +42,6 @@ Other RDF-based-vocabularies could serve as ispiration for an implementation of 
 [7] http://graemestevenson.com/papers/stevenson2011sapphire.pdf
 
 [8] http://jrdf.sourceforge.net/ (don't support OWL)
+
 == other software and related projects ==
 [5] http://jfresnel.gforge.inria.fr/doc.html
