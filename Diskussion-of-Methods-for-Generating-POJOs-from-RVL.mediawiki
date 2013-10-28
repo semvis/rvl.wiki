@@ -22,6 +22,7 @@ Only provides static constants for a vocabulary bundled in a single class. Many 
 
 ==Principle of using Wrappers==
 Create Java-Classes for frequently used Ontology-Classes and wrap Individuals with convenience methods: http://www.langegger.at/content/mapping-between-rdf-and-java-objects-with-jena 
+* More on how to create Semantic Web Apps: http://protegewiki.stanford.edu/wiki/BuildingSemanticWebApplications
 
 = Similar implementations =
 Other RDF-based-vocabularies could serve as ispiration for an implementation of RVL:
