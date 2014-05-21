@@ -1,4 +1,5 @@
-* Home
-* RVL Vocabulary
+* [[RVL|Home]]
+* [[Vocabulary|RVL Vocabulary]]
 * [[Tooling|RVL Tooling]]
-* Diskussion of Methods for Generating POJOs from RVL
+* [[Examples|RVL Example Mappings]]
+* [[Diskussion of Methods for Generating POJOs from RVL]]
