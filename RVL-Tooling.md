@@ -1,2 +1,19 @@
 * RVL Java Code Generator
 * RVL Interpreter
+
+== Installation ==
+
+* check out (or fork and checkout) this repository ("rvl").
+* check out the [VISO repository](https://github.com/viso-ontology/viso-ontology)
+* generate Java Classes from RVL and VISO by running 
+ * VISOapiGenerator and
+ * RVLapiGenerator
+* Maybe refresh your IDE to show the generated code
+* Configure an "ogvic.properties" file by copying "ogvic.properties.template"
+ * Store the properties file to BOTH, the rvl-interpreter and the example projects
+* Try running tests for generating visualisations from the example data
+ * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
+ * run additional tests in the package org.purl.rvl.example ("example" project)
+
+
+
