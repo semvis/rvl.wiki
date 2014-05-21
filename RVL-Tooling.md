@@ -1,7 +1,7 @@
 * RVL Java Code Generator
 * RVL Interpreter
 
-== Installation ==
+=Installation=
 
 * check out (or fork and checkout) this repository ("rvl").
 * check out the [VISO repository](https://github.com/viso-ontology/viso-ontology)
