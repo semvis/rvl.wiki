@@ -1,7 +1,7 @@
 * RVL Java Code Generator
 * RVL Interpreter
 
-Installation
+Installation (WIP, this docu may not yet be complete)
 ============
 
 * check out (or fork and checkout) this repository ("rvl").
