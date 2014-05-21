@@ -15,12 +15,12 @@ Installation (WIP, this docu may not yet be complete)
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
+  * ATTENTION (WIP): not all tests here may be usable. The use case folder is not yet published at GitHub.
 * The (last) generated graphic can be found in the "d3vis" project:
  * Open /gen/html/index.html (via a local webserver, see requirements below)
 
 Requirements
 ============
-* TODO WIP: remove dependeny to non-published use case folder
 * Java 1.6
 * Generated html-files must accessed from a local web server due to access restrictions to local files (e.g. in Firefox)
 
