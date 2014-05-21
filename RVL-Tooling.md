@@ -2,7 +2,7 @@
 * RVL Interpreter
 
 Installation
-=====
+============
 
 * check out (or fork and checkout) this repository ("rvl").
 * check out the [VISO repository](https://github.com/viso-ontology/viso-ontology)
