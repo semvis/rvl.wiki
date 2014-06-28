@@ -29,12 +29,37 @@ WHERE {
 
 - Download the results as turtle (tiny link at the bottom of the page) and simply replace the example data file ".../tutorial/live/***your-data.ttl***" with it.
 
+***
 
-
+## Links to further RVL documentation
+- Summary of already implemented features with examples
+- The specification (before starting the prototype), mostly the status described at  
 
 ***
-### Other places to look for data:
+
+## Other places to look for data:
+
+### Geography 
+- [World fact book (CIA)](http://wifo5-03.informatik.uni-mannheim.de/factbook/snorql/?query=CONSTRUCT+{+%3Fresource+%3Chttp%3A%2F%2Fwifo5-04.informatik.uni-mannheim.de%2Ffactbook%2Fns%23birthrate%3E+%3Fvalue+.+}%0D%0AWHERE+{+%3Fresource+%3Chttp%3A%2F%2Fwifo5-04.informatik.uni-mannheim.de%2Ffactbook%2Fns%23birthrate%3E+%3Fvalue+}%0D%0AORDER+BY+%3Fresource+%3Fvalue)
+<pre>
+CONSTRUCT { 
+?resource factbook:landboundary ?value .
+?resource rdfs:label ?label . 
+?resource factbook:internetusers ?internetusers . 
+}
+WHERE { 
+?resource factbook:landboundary ?value .
+?resource rdfs:label ?label . 
+?resource factbook:internetusers ?internetusers . 
+}
+</pre>
+
+### Music
 - http://dbtune.org/musicbrainz/snorql/?properties
+### Bibliographic Data
 - http://www.lobid.org/api
 - Works of J.R.R. Tolkien : 
-> curl -L --header "Accept: text/rdf+n3" http://api.lobid.org/resource?id=HT002189125
+<pre>curl -L --header "Accept: text/rdf+n3" http://api.lobid.org/resource?id=HT002189125</pre>
+
+### More SPARQL-Endpoints (some alive):
+- http://www.w3.org/wiki/SparqlEndpoints
