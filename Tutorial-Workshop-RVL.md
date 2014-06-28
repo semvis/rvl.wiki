@@ -6,4 +6,4 @@ At the left side you find icons for the software we need, all programs should al
 2. **Firefox** - a browser to watch the generated D3 graphic.
 3. **TopBraid Composer** - (optional) an ontology editor for editing RVL-mappings - in case you prefer graphical editing (this will also give you some guidance).
 
-- **Start with [Tutorial Step #1: PropertyMappings]**
+- Start with [Step #1: PropertyMappings](Tutorial Step #1: PropertyMappings)
