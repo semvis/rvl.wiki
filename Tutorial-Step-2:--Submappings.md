@@ -71,4 +71,4 @@ Finally, you should end up with these two mappings:
 
 - Save the file and run **UseCaseTutorial** again to generate the [localhost:8080/gen/html](localhost:8080/gen/html).
 
-- GO TO LEVEL 3
+- Go to [[Step 3|Tutorial Step 3: Alternative Graphic Representations]] to watch your mappings rendered as a different graphic representation.
