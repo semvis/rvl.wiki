@@ -12,7 +12,7 @@ At the left side you find icons for the software we need, all programs should al
 
 #### Build a simple visualization using the on-board example data on documents and citations:
 
-- Open the file /org.purl.rvl.example/src/test/resources/tutorial/live/your-mappings.ttl in a text editor (if not already open in Eclipse).
+- Open the file /org.purl.rvl.example/src/test/resources/tutorial/live/your-mappings.ttl in a text editor (it should already be opened in Eclipse).
 
 Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) basically means creating declarative mappings from relations in the source data to graphic relations (e.g "Linking" or attributes like "color" and "shape"), which are defined in the [VISO Ontology](http://www-st.inf.tu-dresden.de/semvis/blog/?p=28). Let's assume we want to map the property "cito:cites" (pointing from one document to another) to  the graphic relation "Linking".
 
