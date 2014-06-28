@@ -27,4 +27,6 @@
       ].
 </pre>
 
-- Save the file and run **UseCaseTutorial** again to generate the extended graphic.
+- Save the file and run **UseCaseTutorial** again to generate the [localhost:8080/gen/html](localhost:8080/gen/html).
+
+- GO TO LEVEL 3
