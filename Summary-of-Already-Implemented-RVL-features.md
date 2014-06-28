@@ -22,12 +22,27 @@ The following presents an incomplete overview on these features (WIP):
       .
 </pre>
 
-- Manual value mappings (1-1-mapping from source-to-target-value) can be defined as follows:
+- Manual ValueMappings (1-1-mapping from source-to-target-value) can be defined as follows:
 <pre>
 [ a rvl:valueMapping;
   rvl:sourceValue ro:Requirement;
   rvl:targetValue vg:Containment_Relation;
 ].
+</pre>
+
+- IdentityMappings can pass through source data values to the graphic, which is needed to pass through text values (but rarely in other cases):
+ - Limitations: Currently all values are passed to vg:text_value
+ - Supported source values: all rdf:Literals (all interpreted as strings)
+ - Special source values: "rvl:label" (will look for other common label properties and use the resource's local name otherwise) 
+<pre>
+:LabelTextIdentityMapping
+   a rvl:IdentityMapping ;
+   rvl:sourceProperty rdfs:label ;
+   rvl:sourceProperty rvl:label ;
+   rvl:sourceProperty rvl:IDandTypes ;
+   rvl:targetAttribute
+   vg:text_value ;
+.
 </pre>
 
 ### Defaults ###
