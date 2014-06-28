@@ -31,7 +31,7 @@ The following presents an incomplete overview on these features (WIP):
 </pre>
 
 - IdentityMappings can pass through source data values to the graphic, which is needed to pass through text values (but rarely in other cases):
- - Limitations: Currently all values are passed to vg:text_value
+ - Limitations: currently all values are passed to vg:text_value
  - Supported source values: all rdf:Literals (all interpreted as strings)
  - Special source values (beyond current spec): 
   - ***rvl:label*** - look for other common label properties and use the resource's local name otherwise
@@ -49,7 +49,3 @@ The following presents an incomplete overview on these features (WIP):
 
 ### Defaults ###
 - A text label is automatically added to all graphic object that represent rdfs:Resources unless they already have some text label
-
-
-
- 
