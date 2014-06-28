@@ -38,6 +38,7 @@ WHERE {
 ***
 
 ## Other places to look for data:
+- Some more downloaded example data from the sources below can be found in the examples project (.../tutorial/example-data/...).
 
 ### Geography 
 - [World fact book (CIA)](http://wifo5-03.informatik.uni-mannheim.de/factbook/snorql/?query=CONSTRUCT+{+%3Fresource+%3Chttp%3A%2F%2Fwifo5-04.informatik.uni-mannheim.de%2Ffactbook%2Fns%23birthrate%3E+%3Fvalue+.+}%0D%0AWHERE+{+%3Fresource+%3Chttp%3A%2F%2Fwifo5-04.informatik.uni-mannheim.de%2Ffactbook%2Fns%23birthrate%3E+%3Fvalue+}%0D%0AORDER+BY+%3Fresource+%3Fvalue)
