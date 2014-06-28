@@ -28,3 +28,12 @@ WHERE {
 </pre>
 
 - Download the results as turtle (tiny link at the bottom of the page) and simply replace the example data file ".../tutorial/live/***your-data.ttl***" with it.
+
+
+
+
+***
+### Other places to look for data:
+- http://dbtune.org/musicbrainz/snorql/?properties
+- http://www.lobid.org/api
+- Works of J.R.R. Tolkien : > curl -L --header "Accept: text/rdf+n3" http://api.lobid.org/resource?id=HT002189125
