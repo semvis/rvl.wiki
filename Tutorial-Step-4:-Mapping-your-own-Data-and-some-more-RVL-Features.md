@@ -11,15 +11,19 @@ PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
 PREFIX dbpprop:  <http://dbpedia.org/property/>
 PREFIX dbpedia-owl: <http://dbpedia.org/ontology/>
 
+<pre>
 CONSTRUCT { 
-?serie dbpprop:serialName ?titel .
-?serie dbpedia-owl:publicationDate ?date . 
-?serie dbpedia-owl:subsequentWork ?nextSerial . 
+   ?episode dbpprop:serialName ?title .
+   ?episode dbpedia-owl:publicationDate ?date . 
+   ?episode dbpedia-owl:subsequentWork ?next . 
+   ?episode dbpprop:doctor ?doctor . 
+   ?episode dbpprop:year ?year .
 }
 WHERE {
-   ?serie dbpprop:serialName ?titel .
-   ?serie dbpedia-owl:publicationDate ?date .
-   FILTER ( ?date < "1972-01-01"^^xsd:date && ?date > "1971-01-01"^^xsd:date)
-   ?serie dbpedia-owl:subsequentWork ?nextSerial .
-} ORDER by ?year
+   ?episode dbpprop:serialName ?title .
+   ?episode dbpedia-owl:publicationDate ?date .
+   ?episode dbpedia-owl:subsequentWork ?next .
+   OPTIONAL {?episode dbpprop:doctor ?doctor . } 
+   OPTIONAL {?episode dbpprop:year ?year . }
+} ORDER by ?year LIMIT 300
 </pre>
