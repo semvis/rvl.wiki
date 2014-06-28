@@ -6,7 +6,7 @@ The following presents an incomplete overview on these features (WIP):
 <pre>
 :SomeExampleMapping
       a rvl:PropertyMapping ;
-      rvl:sourceProperty <SOME_PROPERTY_URI> ;
+      rvl:sourceProperty foaf:knows ;
       rvl:targetObjToObjRelation vg:Linking_Directed_Relation ; 
       .
 </pre>
@@ -17,9 +17,17 @@ The following presents an incomplete overview on these features (WIP):
 <pre>
 :SomeExampleMapping
       a rvl:PropertyMapping ;
-      rvl:sourceProperty <SOME_PROPERTY_URI> ;
+      rvl:sourceProperty factbook:internetusers ;
       rvl:targetAttribute vg:color_named ; 
       .
+</pre>
+
+- Manual value mappings (1-1-mapping from source-to-target-value) can be defined as follows:
+<pre>
+[ a rvl:valueMapping;
+  rvl:sourceValue ro:Requirement;
+  rvl:targetValue vg:Containment_Relation;
+].
 </pre>
 
 ### Defaults ###
