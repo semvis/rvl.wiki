@@ -36,4 +36,5 @@ WHERE {
 ### Other places to look for data:
 - http://dbtune.org/musicbrainz/snorql/?properties
 - http://www.lobid.org/api
-- Works of J.R.R. Tolkien : > curl -L --header "Accept: text/rdf+n3" http://api.lobid.org/resource?id=HT002189125
+- Works of J.R.R. Tolkien : 
+> curl -L --header "Accept: text/rdf+n3" http://api.lobid.org/resource?id=HT002189125
