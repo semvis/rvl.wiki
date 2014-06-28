@@ -26,8 +26,4 @@ Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) 
 
 You should see a set of circles labeled with the name of documents connected via arrows to represent the (directed) citation relation between the documents.
 
-GO TO [[LEVEL 2|Tutorial Step 2:  Submappings]] to learn how to add more details using sub-mappings!
-
-***
-
-_This tutorial was created for a workshop on RVL and will sometimes refer to the tooling environment provided as a virtual machine for this workshop._
+Go to [[LEVEL 2|Tutorial Step 2:  Submappings]] to learn how to add more details using sub-mappings!
