@@ -10,9 +10,9 @@ At the left side you find icons for the software we need, all programs should al
 2. **Firefox** - a browser to watch the generated D3 graphic.
 3. **TopBraid Composer** - (optional) an ontology editor for editing RVL-mappings - in case you prefer graphical editing (this will also give you some guidance).
 
-# 1. Build a simple visualization using the on-board example data from the world-fact-book and a template for an RVL mapping file:
+#### Build a simple visualization using the on-board example data from the world-fact-book and a template for an RVL mapping file:
 
-- Open the file /org.purl.rvl.example/src/test/resources/tutorial/live/your-mappings.ttl in a text editor (if not already open in Eclipse).
+1. Open the file /org.purl.rvl.example/src/test/resources/tutorial/live/your-mappings.ttl in a text editor (if not already open in Eclipse).
 
 Visualizing data with RVL basically means creating declarative mappings from relations in the source data to graphic relations (e.g "Linking" or attributes like "color" and "shape"). Let's assume we want to map the property "factbook:landboundary" (pointing from a country to it's neighbor countries) to  the graphic relation "Linking".
 
