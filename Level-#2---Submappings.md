@@ -1,7 +1,5 @@
 - If you move the pointer over the edges, you can observe that also sub-properties of cito:cites have been used in some cases.
 
-- Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.example/src/test/resources/tutorial/live/your-data.ttl) to find all properties that are used .
-
 - Create a second mapping (in the same file) to distinguish the different properties by color:
 
 <pre>
@@ -10,6 +8,8 @@
       rvl:sourceProperty rdf:ID ;
       rvl:targetAttribute vg:color_named ;
 </pre>
+
+- Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.example/src/test/resources/tutorial/live/your-data.ttl) to find all properties that are used .
 
 - Since we want explicitly define, what sub-property is mapped by what color (and also because the automatic mapping is not yet implemented ;) ), we need to add a value mapping: 
 
