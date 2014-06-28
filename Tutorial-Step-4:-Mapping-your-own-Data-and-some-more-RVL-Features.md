@@ -56,6 +56,7 @@ WHERE {
 
 ### Music
 - http://dbtune.org/musicbrainz/snorql/?properties
+
 ### Bibliographic Data
 - http://www.lobid.org/api
 - Works of J.R.R. Tolkien : 
