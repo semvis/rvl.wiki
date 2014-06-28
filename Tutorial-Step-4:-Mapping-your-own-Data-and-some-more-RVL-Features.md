@@ -32,8 +32,8 @@ WHERE {
 ***
 
 ## Links to further RVL documentation
-- Summary of already implemented features with examples
-- The specification (before starting the prototype), mostly the status described at  
+- [[Summary of already implemented RVL features|Summary of Already Implemented RVL features]] with examples
+- The specification (before starting the prototype), mostly the status described in the first [paper](https://www.researchgate.net/publication/239266279_Towards_RVL_a_declarative_language_for_visualizing_RDFSOWL_data/file/9c96051c3622131654.pdf). 
 
 ***
 
