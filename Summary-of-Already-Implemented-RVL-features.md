@@ -11,8 +11,8 @@ The following presents an incomplete overview on these features (WIP):
       .
 </pre>
 
-- Mapping any rdf:Property to a graphic (Object-to-Object) relation such as "vg:Linking_Directed_Relation". 
- - Limitations: does not yet work without value mappings
+- Mapping any rdf:Property to a graphic attribute such as "vg:color_named". 
+ - Limitations: does not yet work without value mapping
  - Supported graphic attributes: vg:color_named, vg:shape_named, vg:color_hsl_lightness, vg:width
 <pre>
 :SomeExampleMapping
