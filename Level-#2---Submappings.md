@@ -11,7 +11,7 @@
 
 - Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.example/src/test/resources/tutorial/live/your-data.ttl) to find all properties that are used .
 
-- Since we want explicitly define, what sub-property is mapped by what color (and also because the automatic mapping is not yet implemented ;) ), we need to add a value mapping: 
+- Since we want to explicitly map each sub-property to a color, we need to add a value mapping: 
 
 <pre>
 :PredicateID2Color
@@ -42,7 +42,7 @@
       ].
 </pre>
 
-Finally you should have these two mappings:
+Finally, you should end up with these two mappings:
 
 <pre>
 :Cites2Linking
