@@ -18,9 +18,7 @@ Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) 
 
 - The file your-mappings.ttl is a template of an rvl mapping file, already containing some useful namespace declarations that you might need. Remember to add a prefix-declaration for all new prefixes that you use. E.g., in this case make sure that the file contains the namespace for the Citation Typing Ontology (CiTO):
 
-<pre>@prefix factbook: <http://wifo5-04.informatik.uni-mannheim.de/factbook/ns#> .</pre>
-
-(This one should already be defined in the template we are using.)
+`@prefix cito:  <http://purl.org/spar/cito/> .`
 
 - Copy the following code to add a Property-Mapping from "cito:cites" to "viso-graphic:Linking_Directed_Relation":
 
@@ -37,3 +35,5 @@ Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) 
 - Execute the (Test) class **UseCaseTutorial** ("org.purl.rvl.example/src/test/java/org/purl/rvl/example/UseCaseTutorial.java") to interpret the mapping with the RVL-tooling and generate a concrete graphic via d3.js:
 
 - Open the generated graphic by (re)loading the page [localhost:8080/gen/html](localhost:8080/gen/html) in Firefox.
+
+You should see a set of circles labeled with the name of documents connected via arrows to represent the (directed) citation relation between the documents.
