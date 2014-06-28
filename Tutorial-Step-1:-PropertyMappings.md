@@ -8,7 +8,7 @@ Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) 
 
 `@prefix cito:  <http://purl.org/spar/cito/> .`
 
-- Copy the following code to add a Property-Mapping from "cito:cites" to "viso-graphic:Linking_Directed_Relation":
+- Copy the following code to add a Property-Mapping from "cito:cites" to "vg:Linking_Directed_Relation" ("vg:" is the prefix of the viso-graphic ontology here):
 
 <pre>
 :Cites2Linking
