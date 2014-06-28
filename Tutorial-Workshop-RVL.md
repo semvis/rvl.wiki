@@ -7,3 +7,10 @@ At the left side you find icons for the software we need, all programs should al
 3. **TopBraid Composer** - (optional) an ontology editor for editing RVL-mappings - in case you prefer graphical editing (this will also give you some guidance).
 
 - Start with [[Step 1: PropertyMappings|Tutorial Step 1: PropertyMappings]]
+
+
+
+
+***
+
+_This tutorial was created for a workshop on RVL and will sometimes refer to the tooling environment provided as a virtual machine for this workshop._
