@@ -69,6 +69,6 @@ Finally, you should end up with these two mappings:
       ].
 </pre>
 
-- Save the file and run **UseCaseTutorial** again to generate the [localhost:8080/gen/html](localhost:8080/gen/html).
+- Save the file and run **UseCaseTutorial** again to generate the [localhost:8080/gen/html](http://localhost:8080/gen/html).
 
 - Go to [[Step 3|Tutorial Step 3: Alternative Graphic Representations]] to watch your mappings rendered as a different graphic representation.
