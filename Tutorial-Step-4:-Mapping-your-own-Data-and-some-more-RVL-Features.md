@@ -30,6 +30,32 @@ WHERE {
 
 - Download the results as turtle (tiny link at the bottom of the page) and simply replace the example data file ".../tutorial/live/***your-data.ttl***" with it.
 
+<pre>
+:SomeExampleMapping
+      rvl:disabled "false"^^xsd:boolean ;
+      a rvl:PropertyMapping ;
+      rvl:sourceProperty dbpedia-owl:subsequentWork ;
+      rvl:targetObjToObjRelation vg:Linking_Directed_Relation ; 
+      .
+      
+:ExampleColorMapping
+      a rvl:PropertyMapping ;
+      rvl:disabled "false"^^xsd:boolean ;
+ 	  rvl:sourceProperty dbpprop:doctor ;
+ 	  rvl:targetAttribute vg:color_named ;
+ 	  rvl:valueMapping [
+		rvl:sourceValue dbpedia:Tom_Baker;
+		rvl:sourceValue "Tom Baker"@en;
+        rvl:targetValue vg:Green;
+      ],[
+		rvl:sourceValue dbpedia:Jon_Pertwee;
+		rvl:sourceValue "Jon Pertwee"@en;
+		rvl:sourceValue "Jon Pertwee";
+		rvl:targetValue vg:Purple;
+	  ]
+      . 
+</pre>
+
 ***
 
 ## Links to further RVL documentation
