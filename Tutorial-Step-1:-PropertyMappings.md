@@ -22,7 +22,7 @@ Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) 
 
 - Execute the (Test) class **UseCaseTutorial** ("org.purl.rvl.example/src/test/java/org/purl/rvl/example/UseCaseTutorial.java") to interpret the mapping with the RVL-tooling and generate a concrete graphic via d3.js:
 
-- Open the generated graphic by (re)loading the page [localhost:8080/gen/html](localhost:8080/gen/html) in Firefox.
+- Open the generated graphic by (re)loading the page [localhost:8080/gen/html](http://localhost:8080/gen/html) in Firefox.
 
 You should see a set of circles labeled with the name of documents connected via arrows to represent the (directed) citation relation between the documents.
 
