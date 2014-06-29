@@ -1,4 +1,4 @@
-- If you move the pointer over the edges, you can observe that also sub-properties of cito:cites have been used in some cases.
+- If you move the pointer over the edges, you can observe that also sub-properties of cito:cites have been used in some cases (showing the tooltip may take a second).
 
 - Create a second mapping (in the same file) to distinguish the different properties by color:
 
@@ -9,9 +9,7 @@
       rvl:targetAttribute vg:color_named ;
 </pre>
 
-- Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.tutorial/src/test/resources/tutorial/live/your-data.ttl) to find all properties that are used .
-
-- Since we want to explicitly map each sub-property to a color, we need to add a value mapping: 
+- Don't yet run the interpreter. Since we want to explicitly map each sub-property to a color, we need to add a value mapping. Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.tutorial/src/test/resources/tutorial/live/your-data.ttl) to find the exact properties that are used.
 
 <pre>
 :PredicateID2Color
@@ -42,7 +40,7 @@
       ].
 </pre>
 
-Finally, you should end up with these two mappings:
+Finally, you should end up with exactly these two mappings:
 
 <pre>
 :Cites2Linking
