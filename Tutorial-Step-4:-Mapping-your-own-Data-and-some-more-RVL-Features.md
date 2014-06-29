@@ -6,10 +6,10 @@
 - In our next examples, we will use "Doctor Who"-data that we loaded from DBpedia with the following **CONSTRUCT** query:
 
 <pre>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
-PREFIX dbpprop:  <http://dbpedia.org/property/>
-PREFIX dbpedia-owl: <http://dbpedia.org/ontology/>
+PREFIX xsd: &lt;http://www.w3.org/2001/XMLSchema#>
+PREFIX foaf:  &lt;http://xmlns.com/foaf/0.1/>
+PREFIX dbpprop:  &lt;http://dbpedia.org/property/>
+PREFIX dbpedia-owl: &lt;http://dbpedia.org/ontology/>
 
 CONSTRUCT { 
    ?episode dbpprop:serialName ?title .
