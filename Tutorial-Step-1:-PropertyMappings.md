@@ -4,7 +4,7 @@ In a first step, we will build a simple visualization using the on-board example
 
 Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) basically means creating declarative mappings from relations in the source data to graphic relations (e.g "Linking" or attributes like "color" and "shape"), which are defined in the graphic module of the [VISO Ontology](http://www-st.inf.tu-dresden.de/semvis/blog/?p=28) (prefix: "vg:"). Let's assume we want to map the property "cito:cites" (pointing from one document to another) to the graphic relation "Linking".
 
-- The file ***your-mappings.ttl*** is a template of an rvl mapping file, already containing some useful namespace declarations that you might need. Remember to add a declaration for all new prefixes that you use. E.g., in this case make sure that the file contains the namespace for the Citation Typing Ontology (CiTO):
+- The file **your-mappings.ttl** is a template of an rvl mapping file, already containing some useful namespace declarations that you might need. Remember to add a declaration for all new prefixes that you use. E.g., in this case make sure that the file contains the namespace for the Citation Typing Ontology (CiTO):
 
 `@prefix cito:  <http://purl.org/spar/cito/> .`
 
@@ -20,7 +20,7 @@ Visualizing data with [RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190) 
 
 - Save your changes.
 
-- Execute the (Test) class **RunInterpreterGraph** ("src/test/java/org/purl/rvl/example/RunInterpreterGraph.java") to interpret the mapping and generate a concrete graphic:
+- Run the (JUnit) test **RunInterpreterGraph** ("src/test/java/org/purl/rvl/tutorial/RunInterpreterGraph.java") to interpret the mapping and generate a concrete graphic:
 
 - Open the generated graphic by (re)loading the page [localhost:8080/gen/html](http://localhost:8080/gen/html) in Firefox.
 
