@@ -21,10 +21,11 @@ CONSTRUCT {
 WHERE {
    ?episode dbpprop:serialName ?title .
    ?episode dbpedia-owl:publicationDate ?date .
-   ?episode dbpedia-owl:subsequentWork ?next .
+   FILTER ( ?date < "1980-01-01"^^xsd:date && ?date > "1970-01-01"^^xsd:date)
+   OPTIONAL {?episode dbpedia-owl:subsequentWork ?next . }
    OPTIONAL {?episode dbpprop:doctor ?doctor . } 
    OPTIONAL {?episode dbpprop:year ?year . }
-} ORDER by ?year LIMIT 300
+} ORDER by ?year LIMIT 500
 </pre>
 
 - Download the results as turtle (tiny link at the bottom of the page) and simply replace the example data file ".../tutorial/live/***your-data.ttl***" with it.
