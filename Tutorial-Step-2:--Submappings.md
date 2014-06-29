@@ -9,7 +9,7 @@
       rvl:targetAttribute vg:color_named ;
 </pre>
 
-- Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.example/src/test/resources/tutorial/live/your-data.ttl) to find all properties that are used .
+- Have a look at the file containing the example-data: **your-data.ttl** (/org.purl.rvl.tutorial/src/test/resources/tutorial/live/your-data.ttl) to find all properties that are used .
 
 - Since we want to explicitly map each sub-property to a color, we need to add a value mapping: 
 
@@ -69,6 +69,6 @@ Finally, you should end up with these two mappings:
       ].
 </pre>
 
-- Save the file and run **UseCaseTutorial** again to generate the [localhost:8080/gen/html](http://localhost:8080/gen/html).
+- Save the file and run **RunInterpreterGraph** again to generate the [localhost:8080/gen/html](http://localhost:8080/gen/html).
 
-- Go to [[Step 3|Tutorial Step 3: Alternative Graphic Representations]] to watch your mappings rendered as a different graphic representation.
+- Go to [[Step 3|Tutorial Step 3: Alternative Graphic Representations]] to watch your mappings rendered as a different type of graphic.
