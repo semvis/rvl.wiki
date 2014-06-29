@@ -21,7 +21,7 @@ CONSTRUCT {
 WHERE {
    ?episode dbpprop:serialName ?title .
    ?episode dbpedia-owl:publicationDate ?date .
-   FILTER ( ?date < "1980-01-01"^^xsd:date && ?date > "1970-01-01"^^xsd:date)
+   FILTER ( ?date &lt; "1980-01-01"^^xsd:date && ?date &gt; "1970-01-01"^^xsd:date)
    OPTIONAL {?episode dbpedia-owl:subsequentWork ?next . }
    OPTIONAL {?episode dbpprop:doctor ?doctor . } 
    OPTIONAL {?episode dbpprop:year ?year . }
