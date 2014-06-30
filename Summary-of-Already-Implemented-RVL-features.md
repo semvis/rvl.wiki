@@ -30,6 +30,8 @@ The following presents an incomplete overview on these features (WIP):
 ].
 </pre>
 
+- Various Automatic ValueMappings are [[available|List of Automatic Value Mappings]].
+
 - IdentityMappings can pass through source data values to the graphic, which is needed to pass through text values (but rarely in other cases):
  - Limitations: currently all values are passed to vg:text_value
  - Supported source values: all rdf:Literals (all interpreted as strings)
