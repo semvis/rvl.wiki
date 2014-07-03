@@ -4,11 +4,30 @@
 
 ## Cases by Example ##
 
-### CC (Continuous -> Continuous) ###
+### OC (Ordered Set -> Continuous Range) ###
+<pre>
+...
+rvl:valueMapping [
+  a rvl:ValueMapping ;
+  rvl:sourceValueOrderedSet (
+    ro:LowPriority
+    ro:MediumPriority
+    ro:HighPriority
+    );
+  rvl:discretize "true"^^xsd:boolean ;
+  rvl:targetValueInterval [
+    a rvl:Interval;
+    rvl:lowerBoundIncl "0";
+    rvl:upperBoundIncl "100";
+    ];
+  ]
+...
+</pre>
 
 ### OO (Ordered Set -> Ordered Set or List) ###
 
 <pre>
+...
 rvl:valueMapping [
    a rvl:ValueMapping ;
    rvl:sourceValueOrderedSet (
@@ -21,7 +40,8 @@ rvl:valueMapping [
         vg:Yellow
         vg:Red
         );
-      ]
+  ]
+...
 </pre>
 
 ### Reusing Valiue mappings ###
