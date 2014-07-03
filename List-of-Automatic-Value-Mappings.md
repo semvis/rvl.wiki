@@ -11,14 +11,14 @@
 rvl:valueMapping [
         a rvl:ValueMapping ;
         rvl:sourceValueOrderedSet (
-        	cito:confirms
-		cito:cites 
-		cito:critiques
+                cito:confirms
+                cito:cites 
+                cito:critiques
 		);
 	rvl:targetValueList (
-		vg:Green
-		vg:Yellow
-		vg:Red
+                vg:Green
+                vg:Yellow
+                vg:Red
 		);
       ]
 </pre>
