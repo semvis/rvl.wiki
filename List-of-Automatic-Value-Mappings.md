@@ -22,3 +22,19 @@ rvl:valueMapping [
         );
       ]
 </pre>
+
+### Reusing Valiue mappings ###
+Value mapping can be defined as blank nodes (as above) or given their own identity for reuse:
+
+</pre>
+:SomeMapping
+      ....
+      rvl:valueMapping :Polar_to_CircleP ;
+      .         
+
+:Polar_to_CircleP
+      a rvl:ValueMapping ;
+      rvl:sourceValue amino-acid:Polar ;
+      rvl:targetValue common-shapes:CircleP; 
+      .
+</pre>
