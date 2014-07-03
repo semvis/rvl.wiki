@@ -1,4 +1,4 @@
-- Visualizing instance data the following mapping is sufficient to visualize the developsFrom relation:
+Visualizing instance data the following mapping is sufficient to visualize the developsFrom relation:
 
 <pre>
 :SomeClassLevelMapping
@@ -19,6 +19,10 @@ However, when you want to use your mapping also to visualize relations between c
       .
 </pre>
 
+The following values are currently supported for ***rvl:inheritedBy***:
+* owl:someValuesFrom
+* owl:allValuesFrom
+* rvl:tBoxRelation
 
 
 
