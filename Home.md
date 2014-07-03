@@ -4,3 +4,5 @@ RVL is a declarative RDF-based language to describe visual mappings from RDFS/OW
 
 An [Example of an RVL mapping](http://www-st.inf.tu-dresden.de/semvis/blog/?p=219) can be found on our blog, where you can also read more about the [idea of RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190).
 
+The examples in the WIKI-pages are written in the [Turtle-Serialization](http://www.w3.org/TeamSubmission/turtle/) of RDF.
+
