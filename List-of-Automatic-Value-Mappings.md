@@ -7,6 +7,7 @@
 ### CC (Continuous -> Continuous) ###
 
 ### OO (Ordered Set -> Ordered Set or List) ###
+
 <pre>
 rvl:valueMapping [
    a rvl:ValueMapping ;
@@ -26,7 +27,7 @@ rvl:valueMapping [
 ### Reusing Valiue mappings ###
 Value mapping can be defined as blank nodes (as above) or given their own identity for reuse:
 
-</pre>
+<pre>
 :SomeMapping
       ....
       rvl:valueMapping :Polar_to_CircleP ;
