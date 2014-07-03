@@ -6,8 +6,19 @@
 
 ### CC (Continuous -> Continuous) ###
 
-### CO (Continuous -> Continuous) ###
-
-### CU (Continuous -> Continuous) ###
-
-### CC (Continuous -> Continuous) ###
+### OO (Ordered Set -> Ordered Set or List) ###
+<pre>
+rvl:valueMapping [
+        a rvl:ValueMapping ;
+        rvl:sourceValueOrderedSet (
+        	cito:confirms
+		cito:cites 
+		cito:critiques
+		);
+	rvl:targetValueList (
+		vg:Green
+		vg:Yellow
+		vg:Red
+		);
+      ]
+</pre>
