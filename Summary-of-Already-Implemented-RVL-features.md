@@ -58,18 +58,21 @@ The following presents a (possibly not complete) overview on the implemented fea
 </pre>
 
 ### Filtering ###
-Currently statements to be visualized by PropertyMapings can be filtered by their subject as follows using rvl:subjectFilter with a string typed with a ...
+Filtering the data of interest is considered to be a preceeding step and out of the scope of RVL. The following means of filtering are only intended to restrict the application of mappings. Currently statements to be visualized by PropertyMapings can be filtered by their subject as follows using rvl:subjectFilter with a string typed with a ...
+
 - ***rvl:classSelector***
 <pre> 
 rvl:subjectFilter "owl:Thing"^^rvl:classSelector; 
   - This will filter subjects to instances of owl:Thing.
 </pre>
+
 - ***rvl:fslSelector***
 <pre> 
 rvl:subjectFilter http://www.w3.org/2000/01/rdf-schema#subClassOf::http://purl.org/obo/owl/PO#PO_0025059"^^rvl:fslSelector;
 </pre>
  - Only very simple FSL like statements as short as the one above allowed so far.
  - Prefixes not yet supported in the expression and as a separator "::" must be used
+
 - ***rvl:sparqlSelector***
 <pre> 
 rvl:subjectFilter " ?s rdfs:subClassOf ?restriction . 
