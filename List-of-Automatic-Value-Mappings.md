@@ -45,7 +45,7 @@ rvl:valueMapping [
 ...
 </pre>
 
-### Reusing Valiue mappings ###
+### Reusing Value mappings ###
 Value mapping can be defined as blank nodes (as above) or given their own identity for reuse:
 
 <pre>
