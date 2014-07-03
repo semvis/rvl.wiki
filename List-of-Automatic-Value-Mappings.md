@@ -4,6 +4,11 @@
 
 ## Cases by Example ##
 
+
+### CC (Continuous Range -> Continuous Range) ###
+
+TODO (Should be implemneted and work similar to the mapping below.)
+
 ### OC (Ordered Set -> Continuous Range) ###
 <pre>
 ...
