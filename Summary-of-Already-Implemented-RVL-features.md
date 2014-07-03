@@ -1,7 +1,8 @@
 In order to learn about what features of RVL have been implemented in the current prototype, look at the mapping files in the tutorial project especially in the folder "***.../tutorial/templates***". More examples can be found in the ***org.purl.rvl.example*** project.
 
+The following presents a (possibly not complete) overview on the implemented features:
+
 ### PropertyMapping to Graphic Object-to-Object Relations  ###
-The following presents an incomplete overview on these features (WIP):
 - Mapping an rdf:Property to a graphic (Object-to-Object) relation such as "vg:Linking_Directed_Relation"
  - Limitations: Property must only be used between resources (like owl:ObjectProperty)
 <pre>
