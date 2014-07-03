@@ -1,4 +1,4 @@
-In order to learn about what features of RVL have been implemented in the current prototype, look at the mapping files in the example project, especially in the folder "***.../tutorial/templates***".
+In order to learn about what features of RVL have been implemented in the current prototype, look at the mapping files in the tutorial project especially in the folder "***.../tutorial/templates***". More examples can be found in the ***org.purl.rvl.example*** project.
 
 ### PropertyMapping to Graphic Object-to-Object Relations  ###
 The following presents an incomplete overview on these features (WIP):
@@ -44,7 +44,8 @@ The following presents an incomplete overview on these features (WIP):
   - currently all values are passed to vg:text_value
   - generated text objects will also be labeled, which is probably not desired
 - Supported source values: all rdf:Literals (all interpreted as strings)
- - Special source values (beyond current spec, WILL ONLY WORK IN SUBMAPPINGS BY NOW):
+ - Special source values (beyond current spec):
+  - ***_WILL ONLY WORK IN SUBMAPPINGS BY NOW_***
   - ***rvl:label*** - look for other common label properties and use the resource's local name otherwise
   - ***rvl:IDandTypes*** - HACK to display the ID and a list of the resource's types, mainly introduced for debugging purposes
 <pre>
