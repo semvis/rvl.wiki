@@ -1,5 +1,6 @@
 In order to learn about what features of RVL have been implemented in the current prototype, look at the mapping files in the example project, especially in the folder "***.../tutorial/templates***".
 
+### PropertyMapping to Graphic Object-to-Object Relations  ###
 The following presents an incomplete overview on these features (WIP):
 - Mapping an rdf:Property to a graphic (Object-to-Object) relation such as "vg:Linking_Directed_Relation"
  - Limitations: Property must only be used between resources (like owl:ObjectProperty)
@@ -11,6 +12,7 @@ The following presents an incomplete overview on these features (WIP):
       .
 </pre>
 
+### PropertyMapping to Graphic Attributes ###
 - Mapping any rdf:Property to a graphic attribute such as "vg:color_named". 
  - Limitations: does not yet work without value mapping
  - Supported graphic attributes: vg:color_named, vg:shape_named, vg:color_hsl_lightness, vg:width
@@ -22,6 +24,8 @@ The following presents an incomplete overview on these features (WIP):
       .
 </pre>
 
+### Manual ValueMapping ###
+
 - Manual ValueMappings (1-1-mapping from source-to-target-value) can be defined as follows:
 <pre>
 [ a rvl:valueMapping;
@@ -30,10 +34,15 @@ The following presents an incomplete overview on these features (WIP):
 ].
 </pre>
 
+### Automatic ValueMapping ###
+
 - Various Automatic ValueMappings are [[available|List of Automatic Value Mappings]].
 
+### IdentityMapping ###
 - IdentityMappings can pass through source data values to the graphic, which is needed to pass through text values (but rarely in other cases):
- - Limitations: currently all values are passed to vg:text_value ; generated text objects will also be labeled, which is probably not desired
+ - Limitations: 
+  - currently all values are passed to vg:text_value
+  - generated text objects will also be labeled, which is probably not desired
  - Supported source values: all rdf:Literals (all interpreted as strings)
  - Special source values (beyond current spec, WILL ONLY WORK IN SUBMAPPINGS BY NOW): 
   - ***rvl:label*** - look for other common label properties and use the resource's local name otherwise
