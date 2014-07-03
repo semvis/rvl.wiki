@@ -14,7 +14,6 @@ rvl:valueMapping [
     ro:MediumPriority
     ro:HighPriority
     );
-  rvl:discretize "true"^^xsd:boolean ;
   rvl:targetValueInterval [
     a rvl:Interval;
     rvl:lowerBoundIncl "0";
@@ -23,6 +22,8 @@ rvl:valueMapping [
   ]
 ...
 </pre>
+
+Adding <pre> rvl:discretize "true"^^xsd:boolean ; </pre> to the Value mapping will discretize the target values into steps (by default the number of these steps is the number of available source values). 
 
 ### OO (Ordered Set -> Ordered Set or List) ###
 
