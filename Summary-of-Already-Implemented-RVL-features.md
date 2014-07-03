@@ -40,11 +40,11 @@ The following presents an incomplete overview on these features (WIP):
 
 ### IdentityMapping ###
 - IdentityMappings can pass through source data values to the graphic, which is needed to pass through text values (but rarely in other cases):
- - Limitations: 
+- Limitations:
   - currently all values are passed to vg:text_value
   - generated text objects will also be labeled, which is probably not desired
- - Supported source values: all rdf:Literals (all interpreted as strings)
- - Special source values (beyond current spec, WILL ONLY WORK IN SUBMAPPINGS BY NOW): 
+- Supported source values: all rdf:Literals (all interpreted as strings)
+ - Special source values (beyond current spec, WILL ONLY WORK IN SUBMAPPINGS BY NOW):
   - ***rvl:label*** - look for other common label properties and use the resource's local name otherwise
   - ***rvl:IDandTypes*** - HACK to display the ID and a list of the resource's types, mainly introduced for debugging purposes
 <pre>
