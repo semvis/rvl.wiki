@@ -57,5 +57,18 @@ The following presents a (possibly not complete) overview on the implemented fea
 .
 </pre>
 
+### Filtering ###
+Currently statements to be visualized by PropertyMapings can be filtered by their subject as follows:
+- using rvl:subjectFilter "SOME_SPARQL_QUERY_BINDING_VARIABLE__S"^^rvl:sparqlSelector
+ - Example:
+  - <pre> 
+rvl:subjectFilter " ?s rdfs:subClassOf ?restriction . 
+?restriction owl:onProperty amino-acid:hasPolarity . 
+?restriction owl:allValuesFrom  amino-acid:Polar . "^^rvl:sparqlSelector; 
+  - _Sure, this is a hack ;) and will be changed to work with a statement set._
+</pre>
+- Limitations:
+ - Not applicable to sub-mappings
+
 ### Defaults ###
 - A text label is automatically added to all graphic object that represent rdfs:Resources unless they already have some text label
