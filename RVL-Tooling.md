@@ -10,6 +10,7 @@ Installation (WIP, this docu may not yet be complete)
  * VISOapiGenerator and
  * RVLapiGenerator
 * Maybe refresh your IDE to show the generated code
+* On errors make sure to update your maven repository in order to have the latest RDF-Generator (Collection instead of List parameter generated for one method in old version)
 * Configure an "ogvic.properties" file by copying "ogvic.properties.template"
  * Store the properties file to BOTH, the rvl-interpreter and the example projects
 * Try running tests for generating visualisations from the example data
