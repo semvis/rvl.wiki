@@ -70,15 +70,18 @@ rvl:subjectFilter "owl:Thing"^^rvl:classSelector;
 <pre> 
 rvl:subjectFilter http://www.w3.org/2000/01/rdf-schema#subClassOf::http://purl.org/obo/owl/PO#PO_0025059"^^rvl:fslSelector;
 </pre>
+ - This will filter subjects to sub-classes of "PO_0025059"
  - Only very simple FSL like statements as short as the one above allowed so far.
  - Prefixes not yet supported in the expression and as a separator "::" must be used
 
 - ***rvl:sparqlSelector***
+ - For more complex filtering demands a SPARQL query can used as a filter.
 <pre> 
 rvl:subjectFilter " ?s rdfs:subClassOf ?restriction . 
 ?restriction owl:onProperty amino-acid:hasPolarity . 
 ?restriction owl:allValuesFrom  amino-acid:Polar . "^^rvl:sparqlSelector; 
 </pre>
+ -  This will filter subjects to those classes being restricted to "Polar" for all values of "hasPolarity".
  - _Sure, this is a hack ;) and will be changed to work with a statement set._
 - General limitations:
  - Not applicable to sub-mappings
