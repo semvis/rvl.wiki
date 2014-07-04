@@ -90,6 +90,50 @@ rvl:valueMapping [
 ...
 </pre>
 
+### UC (Nominal unordered set -> Continuous range) ###
+
+<pre>
+...
+rvl:valueMapping [
+        a rvl:ValueMapping ;
+		rvl:sourceValue rexd:Travel;
+		rvl:sourceValue	rexd:Sci-Fi;
+		rvl:sourceValue	rexd:Science;
+		rvl:targetValueInterval [
+        	a rvl:Interval;
+        	rvl:upperBoundIncl "100";
+        	rvl:lowerBoundIncl "0";
+        ];
+      ];
+...
+</pre>
+
+### UU (Nominal unordered set -> Nominal unordered set) ###
+
+<pre>
+...
+rvl:valueMapping [
+        a rvl:ValueMapping ;
+		rvl:sourceValue rexd:World;
+		rvl:sourceValue "World";
+		rvl:sourceValue "World"^^xsd:string;
+		rvl:sourceValue "World"@en;
+		rvl:sourceValue "World"@en-us;
+		
+		rvl:targetValue vg:Yellow;
+		rvl:targetValue vg:Green;
+		rvl:targetValue vg:Orange;
+		rvl:targetValue vg:Blue;
+		rvl:targetValue vg:DarkRed;
+		rvl:targetValue vg:Red;
+		rvl:targetValue vg:Purple;
+		rvl:targetValue vg:LightYellow;
+      ];
+...
+</pre>
+- Both resources and literals can be source values.
+- There have to be at least as much source as target values. 
+
 ### Reusing Value mappings ###
 Value mapping can be defined as blank nodes (as above) or given their own identity for reuse:
 
