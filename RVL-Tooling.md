@@ -19,7 +19,7 @@ Installation (WIP)
 ============
 
 * check out (or fork and checkout) this repository ("rvl").
-* check out the [VISO repository](https://github.com/viso-ontology/viso-ontology)
+* check out the [VISO repository (version for RVL)](https://github.com/janpolowinski/viso-ontology)
 * generate JAVA classes from RVL and VISO by running 
  * VISOapiGenerator and
  * RVLapiGenerator
