@@ -25,7 +25,7 @@ rvl:valueMapping [
 ...
 </pre>
 
-### CO (Quantitative continuous range -> Ordinal List) ###
+### CO (Quantitative continuous range -> Ordinal list) ###
 <pre>
 ...
 rvl:valueMapping [
