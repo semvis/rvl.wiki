@@ -1,5 +1,5 @@
-Projects Overview
-============
+== Projects Overview ==
+
 * **org.purl.rvl.tooling.codegen.rdfreactor** (REQUIRED)
   * Code generator for creating RVL Java POJOs as wrappers for the RVL (RDFS/OWL classes)
 * **org.purl.rvl.tooling.rvl-interpreter** (REQUIRED)
@@ -15,8 +15,7 @@ Projects Overview
 _Additionally, you need to have VISO from ***https://github.com/janpolowinski/viso-ontology*** in the same folder as the projects above._
 
 
-Installation (WIP)
-============
+== Installation (WIP) ==
 
 * check out (or fork and checkout) this repository ("rvl").
 * check out the [VISO repository (version for RVL)](https://github.com/janpolowinski/viso-ontology)
@@ -34,8 +33,7 @@ Installation (WIP)
 * The (last) generated graphic can be found in the "d3vis" project:
  * Open /gen/html/index.html (via a local webserver, see requirements below)
 
-Requirements
-============
+== Requirements ==
 * Java 1.6
 * Generated html-files must accessed from a local web server due to access restrictions to local files (e.g. in Firefox)
 
