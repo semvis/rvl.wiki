@@ -1,9 +1,9 @@
-### Overview possible combinations of source and target values when performing automatic value mappings ###
+The following gives an overview possible combinations of source and target values when performing automatic value mappings ###
 
 ![Overview possible combinations of source and target values when performing automatic value mappings](http://141.76.68.42/docu/rvl/files/source_target_vm_combinations_by_som.png)
 
 ## Cases by Example ##
-
+Note that these examples do not cover all cases from the matrix, but are limited to the implemented cases and exclude some unlikely cases, where information is unnecessarily lost.
 
 ### CC (Quantitative continuous range -> Quantitative continuous range) ###
 - Note: There seems to be a bug when setting lowerBoundIncl
