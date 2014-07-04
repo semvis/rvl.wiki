@@ -4,7 +4,11 @@ The following presents a (possibly not complete) overview on the implemented fea
 
 ### PropertyMapping to Graphic Object-to-Object Relations  ###
 - Mapping an rdf:Property to a graphic (Object-to-Object) relation such as "vg:Linking_Directed_Relation"
- - Limitations: Property must only be used between resources (like owl:ObjectProperty)
+- Implemented graphic attributes:
+ - vg:color_named (Values should become all defined by CSS. For now only vg:Red, vg:Green, ... are supported. Search the [currently used version of VISO/graphic for RVL](https://github.com/janpolowinski/viso-ontology/blob/master/modules/graphic-for-rvl-codegen-old/viso-graphic.ttl) for others
+ - vg:shape_named
+- Limitations: Property must only be used between resources (like owl:ObjectProperty)
+
 <pre>
 :SomeExampleMapping
       a rvl:PropertyMapping ;
