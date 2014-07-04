@@ -71,7 +71,7 @@ rvl:subjectFilter "owl:Thing"^^rvl:classSelector;
 rvl:subjectFilter http://www.w3.org/2000/01/rdf-schema#subClassOf::http://purl.org/obo/owl/PO#PO_0025059"^^rvl:fslSelector;
 </pre>
  - This will filter subjects to sub-classes of "PO_0025059"
- - Only very simple FSL like statements as short as the one above allowed so far.
+ - Only very simple [FSL](http://www.w3.org/2005/04/fresnel-info/fsl/) like statements as short as the one above allowed so far.
  - Prefixes not yet supported in the expression and as a separator "::" must be used
 
 - ***rvl:sparqlSelector***
