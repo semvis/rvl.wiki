@@ -47,11 +47,12 @@ The following presents a (possibly not complete) overview on the implemented fea
 
 ### Manual ValueMapping ###
 
-- Manual ValueMappings (1-1-mapping from source-to-target-value) can be defined as follows:
+- Manual value mappings are n-to-1-mappings from 1 or more source values to exactly 1 target value:
 <pre>
 [ a rvl:valueMapping;
-  rvl:sourceValue ro:Requirement;
-  rvl:targetValue vg:Containment_Relation;
+   rvl:sourceValue dbpedia:Tom_Baker;
+   rvl:targetValue vg:Green;
+   # rvl:sourceValue "Tom Baker"@en; # optionally more values ...
 ].
 </pre>
 
