@@ -6,8 +6,44 @@
 
 
 ### CC (Continuous Range -> Continuous Range) ###
+- Note: There seems to be a bug when setting lowerBoundIncl
+<pre>
+...
+rvl:valueMapping [
+        a rvl:ValueMapping ;
+		rvl:sourceValueInterval [
+			a rvl:Interval;
+			rvl:upperBoundIncl "1000";
+			rvl:lowerBoundIncl "0";
+		];
+        rvl:targetValueInterval [
+        	a rvl:Interval;
+        	rvl:upperBoundIncl "130";
+        	rvl:lowerBoundIncl "30";
+        ];
+      ];
+...
+</pre>
 
-TODO (Should be implemneted and work similar to the mapping below.)
+### CO (Quantitative continuous range -> Ordinal List) ###
+<pre>
+...
+rvl:valueMapping [
+        a rvl:ValueMapping ;
+		rvl:sourceValueInterval [
+			a rvl:Interval;
+			rvl:upperBoundIncl "1000";
+			rvl:lowerBoundIncl "0";
+		];
+		rvl:targetValueList (
+			vg:Red vg:Orange vg:Yellow
+		);
+      ];
+...
+</pre>
+
+
+
 
 ### OC (Ordered Set -> Continuous Range) ###
 <pre>
@@ -24,7 +60,7 @@ rvl:valueMapping [
     rvl:lowerBoundIncl "0";
     rvl:upperBoundIncl "100";
     ];
-  ]
+  ];
 ...
 </pre>
 
