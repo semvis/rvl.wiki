@@ -5,7 +5,7 @@
 ## Cases by Example ##
 
 
-### CC (Continuous Range -> Continuous Range) ###
+### CC (Quantitative continuous range -> Quantitative continuous range) ###
 - Note: There seems to be a bug when setting lowerBoundIncl
 <pre>
 ...
@@ -41,6 +41,8 @@ rvl:valueMapping [
       ];
 ...
 </pre>
+
+Add <pre>rvl:invertOrderOfTargetValues "true"^^xsd:boolean;</pre> to the value mapping in order to flip the target value list.
 
 
 
