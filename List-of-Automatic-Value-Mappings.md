@@ -42,7 +42,9 @@ rvl:valueMapping [
 ...
 </pre>
 
-Add <pre>rvl:invertOrderOfTargetValues "true"^^xsd:boolean;</pre> to the value mapping in order to flip the target value list.
+- Add `rvl:invertOrderOfTargetValues "true"^^xsd:boolean;` to the value mapping in order to flip the target value list. 
+- You may also use literals as target values: `rvl:targetValueList ( "0"^^xsd:float "50"^^xsd:float "100"^^xsd:float );`
+
 
 
 
