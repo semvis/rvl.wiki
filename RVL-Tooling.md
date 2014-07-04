@@ -25,7 +25,7 @@ _Additionally, you need to have VISO from ***https://github.com/janpolowinski/vi
 * Maybe refresh your IDE to show the generated code
 * On errors make sure to update your maven repository in order to have the latest RDF-Generator (Collection instead of List parameter generated for one method in old version)
 * Configure an "ogvic.properties" file by copying "ogvic.properties.template"
- * Store the properties file to BOTH, the rvl-interpreter and the example projects
+ * Store the properties file to the rvl-interpreter project but **ALSO to the example and tutorial project** (if you want to use them)
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
