@@ -58,7 +58,7 @@ The following presents a (possibly not complete) overview on the implemented fea
 
 ### Automatic ValueMapping ###
 
-- Various Automatic ValueMappings are [[available|List of Automatic Value Mappings]].
+- Various automatic value mappings are [[available|List of Automatic Value Mappings]].
 
 ### IdentityMapping ###
 - IdentityMappings can pass through source data values to the graphic, which is needed to pass through text values (but rarely in other cases):
