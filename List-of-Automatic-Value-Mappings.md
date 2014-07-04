@@ -49,7 +49,7 @@ rvl:valueMapping [
 
 
 
-### OC (Ordered Set -> Continuous Range) ###
+### OC (Ordinal ordered set -> Quantitative continuous range) ###
 <pre>
 ...
 rvl:valueMapping [
@@ -70,7 +70,7 @@ rvl:valueMapping [
 
 Adding <pre> rvl:discretize "true"^^xsd:boolean ; </pre> to the Value mapping will discretize the target values into steps (by default the number of these steps is the number of available source values). 
 
-### OO (Ordered Set -> Ordered Set or List) ###
+### OO (Ordinal ordered set -> Ordinal ordered set or list) ###
 
 <pre>
 ...
