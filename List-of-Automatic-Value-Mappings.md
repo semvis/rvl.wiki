@@ -68,7 +68,7 @@ rvl:valueMapping [
 ...
 </pre>
 
-Adding <pre> rvl:discretize "true"^^xsd:boolean ; </pre> to the Value mapping will discretize the target values into steps (by default the number of these steps is the number of available source values). 
+Target values are automatically discretized into n steps (by default n is the number of available source values).
 
 ### OO (Ordinal ordered set -> Ordinal ordered set or list) ###
 
