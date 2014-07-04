@@ -14,6 +14,12 @@ The following presents a (possibly not complete) overview on the implemented fea
       .
 </pre>
 
+#### Supported Relations ####
+- vg: Linking_Directed_Relation
+- vg: Linking_Undirected_Relation
+- vg: Labeling_Relation
+- see for a [complete list](http://141.76.68.42/docu/graphic/index.html#http://purl.org/viso/graphic/Object-to-Object_Relation) of other not yet implemented relations
+
 ### PropertyMapping to Graphic Attributes ###
 - Mapping any rdf:Property to a graphic attribute such as "vg:color_named". 
  - Limitations: does not yet work without value mapping
