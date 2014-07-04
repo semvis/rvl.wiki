@@ -29,9 +29,9 @@ _Additionally, you need to have VISO from ***https://github.com/janpolowinski/vi
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
-  * ATTENTION (WIP): not all tests here may be usable. The use case folder is not yet published at GitHub.
 * The (last) generated graphic can be found in the "d3vis" project:
  * Open /gen/html/index.html (via a local webserver, see requirements below)
+* If you want to look at he generated Abtract Visual Model (AVM), you should find it in the **interpreter project's** gen folder
 
 ## Requirements ##
 * Java 1.6
