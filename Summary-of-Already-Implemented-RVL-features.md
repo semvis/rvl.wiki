@@ -5,9 +5,10 @@ The following presents a (possibly not complete) overview on the implemented fea
 ### PropertyMapping to Graphic Object-to-Object Relations  ###
 - Mapping an rdf:Property to a graphic (Object-to-Object) relation such as "vg:Linking_Directed_Relation"
 - Implemented graphic attributes:
- - vg:color_named
-  - Values should become all defined by CSS. For now only vg:Red, vg:Green, ... are supported. Search the [currently used version of VISO/graphic for RVL](https://github.com/janpolowinski/viso-ontology/blob/master/modules/graphic-for-rvl-codegen-old/viso-graphic.ttl) for others
- - vg:shape_named
+  - vg:color_named
+    - Values should become all defined by CSS. For now only vg:Red, vg:Green, ... are supported. Search the [currently used version of VISO/graphic for RVL](https://github.com/janpolowinski/viso-ontology/blob/master/modules/graphic-for-rvl-codegen-old/viso-graphic.ttl) for others
+- vg:shape_named
+  - E.g. common-shapes:Square, common-shapes:Rhomb, common-shapes:Cross, common-shapes:Star18 ...
   - All named SVG objects in [org.purl.rvl.tooling.d3vis/svg/symbols.svg](https://github.com/janpolowinski/rvl/blob/master/org.purl.rvl.tooling.d3vis/svg/symbols.svg)
   - It is planned to dereferenciate arbitrary SVG files and use them as shapes
   - Limitation: The area of the SVG-shapes cannot be calculated at the moment. This leads to inacurate sizing (square pixels)
