@@ -51,8 +51,8 @@ The following presents a (possibly not complete) overview on the implemented fea
 <pre>
 [ a rvl:valueMapping;
    rvl:sourceValue dbpedia:Tom_Baker;
-   rvl:targetValue vg:Green;
    # rvl:sourceValue "Tom Baker"@en; # optionally more values ...
+   rvl:targetValue vg:Green;
 ].
 </pre>
 
