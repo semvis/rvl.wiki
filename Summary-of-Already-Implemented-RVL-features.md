@@ -109,3 +109,4 @@ rvl:subjectFilter " ?s rdfs:subClassOf ?restriction .
 
 ### Defaults ###
 - A text label is automatically added to all graphic object that represent rdfs:Resources unless they already have some text label
+- (Graphic) nodes representing identical resources are co-highlighted on hovering the mouse over one of the nodes
