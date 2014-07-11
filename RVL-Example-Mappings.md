@@ -17,5 +17,3 @@ see [Blogpost](http://www-st.inf.tu-dresden.de/semvis/blog/?p=219) for a running
 ![](http://www-st.inf.tu-dresden.de/semvis/blog/wp-content/uploads/2014/07/CiTO-Icon-labeling-on-connector.png)
 
 the same relations visualized using icon labeling
-
-[[Mapping shape]]
