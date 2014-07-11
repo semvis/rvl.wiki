@@ -1,4 +1,5 @@
-Examples of using RVL to create visualizations for a test set of various ontologies
+Screenshots of using RVL to create visualizations for a test set of various ontologies
+[Live (interactive) examples with example RVL code](http://www-st.inf.tu-dresden.de/semvis/blog/?page_id=287) can be found on our blog.
 
 ### Plant Ontology - developsFrom relation ###
 
