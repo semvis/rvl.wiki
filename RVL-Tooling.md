@@ -25,8 +25,8 @@ _Additionally, you need to have VISO from ***https://github.com/janpolowinski/vi
 * Maybe refresh your IDE to show the generated code
 * On errors:
  * _Collection instead of List parameter generated in RVL code_
-  * make sure to update your maven repository in order to have the latest RDF-Generator
-  * if this doesn't help remove "org/semweb4j" from your local maven repository (USER_HOME/".m2" directory) and try deleting the generated RVL code at "org.purl.rvl.java.gen.rvl" in the reactor-project.
+   * make sure to update your maven repository in order to have the latest RDF-Generator
+   * if this doesn't help remove "org/semweb4j" from your local maven repository (USER_HOME/".m2" directory) and try deleting the generated RVL code at "org.purl.rvl.java.gen.rvl" in the reactor-project.
 * Configure an "ogvic.properties" file by copying "ogvic.properties.template"
  * Store the properties file to the rvl-interpreter project but **ALSO to the example and tutorial project** (if you want to use them)
 * Try running tests for generating visualisations from the example data
