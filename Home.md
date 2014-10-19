@@ -8,3 +8,5 @@ We provide a basic [[JAVA-Interpreter and some other tooling for RVL|RVL-Tooling
 
 All examples in the WIKI-pages are written in the [Turtle-Serialization](http://www.w3.org/TeamSubmission/turtle/) of RDF.
 
+Download Alpha-Version of [RVL-Tooling](rvl-tooling.zip) (Test).
+
