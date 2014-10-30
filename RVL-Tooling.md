@@ -9,6 +9,8 @@
   * Examples and Tests for the basic RVL features
 * **org.purl.rvl.example**
   * Additional example files (data and mappings) based on real-life ontologies
+* **org.purl.rvl.server** (Experimental)
+  * Allows for sending RDFS/OWL data + RVL mappings and retrieve JSON data for D3. 
 * **org.purl.rvl.tutorial**
   * A tutorial on RVL
 
