@@ -11,6 +11,7 @@
   * Additional example files (data and mappings) based on real-life ontologies
 * **org.purl.rvl.server** (Experimental)
   * Allows for sending RDFS/OWL data + RVL mappings and retrieve JSON data for D3. 
+  * [API](API)
 * **org.purl.rvl.tutorial**
   * A tutorial on RVL
 
