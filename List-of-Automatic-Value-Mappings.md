@@ -134,6 +134,10 @@ rvl:valueMapping [
 - Both resources and literals can be source values.
 - There have to be at least as much source as target values. 
 
+### Further settings for automatic value mappings ###
+<pre> rvl:invertOrderOfTargetValues</pre> 
+- switches the order of target values, given that they are ordered
+
 ### Reusing Value mappings ###
 Value mapping can be defined as blank nodes (as above) or given their own identity for reuse:
 
