@@ -27,8 +27,9 @@ _Additionally, you need to have VISO from ***https://github.com/janpolowinski/vi
  * RVLapiGenerator
 * Maybe refresh your IDE to show the generated code
 * On errors (e.g. _Collection instead of List parameter generated in RVL code_ )
- * make sure to update your maven repository in order to have the latest RDF-Generator
+ * make sure to update your maven repository in order to have the latest RDF-Generator (5.0.1 is out now on maven central)
  * if this doesn't help remove "org/semweb4j" from your local maven repository (USER_HOME/".m2" directory) and try deleting the generated RVL code at "org.purl.rvl.java.gen.rvl" in the reactor-project.
+ * make sure you are NOT using the Oracle Java 1.8 JDK, the velocity templating used by RDF-Generator seems to have trouble with this (concurrent modification exception). Use the JDK for 1.7 instead (http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).
 * Configure an "ogvic.properties" file by copying "ogvic.properties.template"
  * Store the properties file to the rvl-interpreter project but **ALSO to the example and tutorial project** (if you want to use them)
 * Try running tests for generating visualisations from the example data
