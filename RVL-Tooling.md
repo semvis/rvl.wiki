@@ -38,6 +38,7 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
+* In order to make the bootstrapping work and avoid errors with the generation of the static versions (generated html pages), there needs to be a folder gen/json and gen/html in the server project (these folders are not checked in to git) (TODO)
 * The (last) generated graphic can be found in the "d3vis" project:
  * Open /gen/html/index.html (via a local webserver, see requirements below)
 * If you want to look at he generated Abtract Visual Model (AVM), you should find it in the **interpreter project's** gen folder
