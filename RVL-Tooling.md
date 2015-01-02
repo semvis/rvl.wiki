@@ -21,7 +21,7 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
 ## Installation (WIP) ##
 
 * check out (or fork and checkout) this repository ("rvl").
-* check out the [VISO repository (version for RVL)](https://github.com/janpolowinski/viso-ontology)
+* check out the [VISO repository (version for RVL)](https://github.com/viso-ontology/viso-ontology)
 * generate JAVA classes from RVL and VISO by running 
  * VISOapiGenerator and
  * RVLapiGenerator
