@@ -34,6 +34,7 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
  * The generated class org.purl.rvl.java.gen.rvl.PropertyMapping must extend org.purl.rvl.java.gen.rvl.Mapping
 * Configure an "ogvic.properties" file by copying "ogvic.properties.template"
  * Store the properties file to the rvl-interpreter project but **ALSO to the example and tutorial project** (if you want to use them)
+* install the viso-ontology to your maven repository (run "mvn install" in the viso-ontology folder)
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
