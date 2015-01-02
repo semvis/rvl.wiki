@@ -15,7 +15,7 @@
 * **org.purl.rvl.tutorial**
   * A tutorial on RVL
 
-_Additionally, you need to have VISO from ***https://github.com/janpolowinski/viso-ontology*** in the same folder as the projects above._
+_Additionally, you need to have VISO from ***https://github.com/viso-ontology/viso-ontology*** in the same folder as the projects above._
 
 
 ## Installation (WIP) ##
