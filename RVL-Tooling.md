@@ -37,15 +37,14 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
 * The generated code needs to be fixed manually at the moment:
  * The generated class org.purl.rvl.java.gen.rvl.PropertyMapping must extend org.purl.rvl.java.gen.rvl.Mapping
 * Save a "semvis.properties" file to the root of your file system (/semvis.properties) by copying "semvis.properties.template" from the "commons" projects and make it readable. The file may be empty.
- * Store the properties file to the rvl-interpreter project but **ALSO to the example and tutorial project** (if you want to use them)
 * install the viso-ontology to your maven repository (run "mvn install" in the viso-ontology folder)
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
-* In order to make the bootstrapping work and avoid errors with the generation of the static versions (generated html pages), there needs to be a folder gen/json and gen/html in the server project (these folders are not checked in to git) (TODO)
 * The (last) generated graphic can be found in the "d3vis" project:
  * Open /gen/html/index.html (via a local webserver, see requirements below)
 * If you want to look at he generated Abtract Visual Model (AVM), you should find it in the **interpreter project's** gen folder
+* Temporary files are written to the default Java temporary directory (System property "java.io.tmpdir"), which usually should be "$TOMCAT_HOME/temp".
 
 ## Requirements ##
 * Java 1.7
