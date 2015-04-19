@@ -36,7 +36,7 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
 * Using JDK 1.6 errors like unsupported major minor version may occur --> make sure the run-configuration is using JDK 1.7. Maven-update-projects will set the project settings to the settings from the POM! JDK 1.6 may also generate the wrong list class (Imac, lion), though this seems to happen as well for JDK 1.7 sometimes. Manually fixing (see next step and regenerating the RVL code helps somehow)
 * The generated code needs to be fixed manually at the moment:
  * The generated class org.purl.rvl.java.gen.rvl.PropertyMapping must extend org.purl.rvl.java.gen.rvl.Mapping
-* Configure an "ogvic.properties" file by copying "ogvic.properties.template"
+* Save a "semvis.properties" file to the root of your file system (/semvis.properties) by copying "semvis.properties.template" from the "commons" projects and make it readable. The file may be empty.
  * Store the properties file to the rvl-interpreter project but **ALSO to the example and tutorial project** (if you want to use them)
 * install the viso-ontology to your maven repository (run "mvn install" in the viso-ontology folder)
 * Try running tests for generating visualisations from the example data
