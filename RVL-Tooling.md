@@ -41,8 +41,11 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
 * Try running tests for generating visualisations from the example data
  * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
  * run additional tests in the package org.purl.rvl.example ("example" project)
-* The (last) generated graphic can be found in the "d3vis" project:
- * Open /gen/html/index.html (via a local webserver, see requirements below)
+<!--* The (last) generated graphic can be found in the "d3vis" project:
+ * Open /gen/html/index.html (via a local webserver, see requirements below)-->
+* Open the d3.js frontend via a webserver and open "web/example-html/single-page/index-rest.html"
+  * for this you may simply add the "org.purl.rvl.tooling.d3vis/src/main/resources" folder to your webserver
+  * opening the page directly from the file system won't work (due to access restrictions)
 * If you want to look at he generated Abtract Visual Model (AVM), you should find it in the **interpreter project's** gen folder
 * Temporary files are written to the default Java temporary directory (System property "java.io.tmpdir"), which usually should be "$TOMCAT_HOME/temp".
 
