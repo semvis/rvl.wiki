@@ -5,5 +5,5 @@
    * [[Implemented Features|Summary of Already Implemented RVL features]] 
  * [[Tutorial|Tutorial Workshop RVL]]
 * For Developers 
- * [[API-Doku]]
+ * [[API]]
  * Discussion: [[Generating POJOs from RVL|Discussion of Methods for Generating POJOs from RVL]]
