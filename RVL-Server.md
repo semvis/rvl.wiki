@@ -1,0 +1,2 @@
+### Temporary files ###
+Temporary files are currently required to store the edited data and mapping definitions. They are stored using the `java.io.tmpdir` directory. See test ProjectsResource#saveToTempFile. This should work in Tomcat as well as using the embedded Grizzly server. 
