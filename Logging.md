@@ -1,0 +1,1 @@
+Until logging is configurable via properties files edit OGVICProcess and change the log level and pick another formatter if desired.
