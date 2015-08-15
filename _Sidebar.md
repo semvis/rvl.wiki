@@ -2,7 +2,8 @@
  * [[Vocabulary|RVL Vocabulary]]
  * [[Examples|RVL Example Mappings]]
  * [[Tooling|RVL Tooling]]
-   * [[Implemented Features|Summary of Already Implemented RVL features]] 
+   * [[Implemented Features|Summary of Already Implemented RVL features]]
+   * [[Logging]]
  * [[Tutorial|Tutorial Workshop RVL]]
 * For Developers 
  * [[API]]
