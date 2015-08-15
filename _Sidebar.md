@@ -4,6 +4,7 @@
  * [[Tooling|RVL Tooling]]
    * [[Implemented Features|Summary of Already Implemented RVL features]]
    * [[Logging]]
+   * [[RVL-Server]]
  * [[Tutorial|Tutorial Workshop RVL]]
 * For Developers 
  * [[API]]
