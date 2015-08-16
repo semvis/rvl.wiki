@@ -1,24 +1,24 @@
 ## Projects Overview ##
 
-* **org.purl.rvl.tooling.codegen.rdfreactor** (REQUIRED)
+* **codegen.rdfreactor** (REQUIRED)
   * Code generator for creating RVL Java POJOs as wrappers for the RVL (RDFS/OWL classes)
-* **org.purl.rvl.tooling.rvl-interpreter** (REQUIRED)
+* **rvl-interpreter** (REQUIRED)
   * RVL interpreter 
-* **org.purl.rvl.tooling.d3vis** (REQUIRED)
+* **rvl-d3vis** (REQUIRED)
   * RVL generator for D3.js conform data
   * Examples and Tests for the basic RVL features
-* **org.purl.rvl.vocabulary** (REQUIRED)
+* **rvl-vocabulary** (REQUIRED)
   * The RVL vocabulary itself as an RDFS/OWL ontology
   * The RVL schema in SPIN for constraint checking
-* **org.purl.rvl.example**
+* **rvl-example**
   * Additional example files (data and mappings) based on real-life ontologies
-* **org.purl.rvl.server** (Experimental)
+* **rvl-server** (Experimental)
   * Allows for sending RDFS/OWL data + RVL mappings and retrieve JSON data for D3. 
   * [API](API)
-* **org.purl.rvl.tutorial** (OUTDATED)
+* **rvl-tutorial** (OUTDATED)
   * A tutorial on RVL
 
-_Additionally, you need to have VISO from ***https://github.com/viso-ontology/viso-ontology*** in the same folder as the projects above._
+_Additionally, you need to have VISO from ***https://github.com/viso-ontology/viso-ontology*** in the same folder as the projects above (for code generation) *AND* installed to your maven repository._
 
 
 ## Installation (WIP) ## (OUTDATED)
