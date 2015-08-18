@@ -1,0 +1,1 @@
+Debugging the web app can be done by starting the embedded Grizzly server from your IDE. Run ´org.purl.rvl.server.Main.java´ in debug mode.
