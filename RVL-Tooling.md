@@ -38,9 +38,11 @@ _Additionally, you need to have VISO from ***https://github.com/viso-ontology/vi
  * The generated class org.purl.rvl.java.gen.rvl.PropertyMapping must extend org.purl.rvl.java.gen.rvl.Mapping
 * Save a "semvis.properties" file to the root of your file system (/semvis.properties) by copying "semvis.properties.template" from the "commons" projects and make it readable. The file may be empty.
 * install the viso-ontology to your maven repository (run "mvn install" in the viso-ontology folder)
+* Deploying the rvl-server to, e.g., Tomcat:
+  * `cd rvl-server; mvn war:war`
 * Try running tests for generating visualisations from the example data
- * run all tests in the package org.purl.rvl.example.basic ("rvl-interpreter" project)
- * run additional tests in the package org.purl.rvl.example ("example" project)
+ * run all tests in the package org.purl.rvl.example.basic ("rvl-process" module): `cd rvl-process; mvn test`
+ * run additional tests in the package org.purl.rvl.example ("rvl-example" module): `cd rvl-example; mvn test`
 * Open the d3.js frontend via a webserver e.g., by creating a symlink:
 `ln -s /<your-path-to-rvl>/rvl-d3vis/src/main/resources semvis`
   * The frontend must be accessed from a local web server due to access restrictions to local files (e.g. in Firefox), just opening the html files won't work!
