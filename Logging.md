@@ -1,1 +1,5 @@
-Until logging is configurable via properties files edit OGVICProcess and change the log level and pick another formatter if desired.
+Logging can be configured by passing a system property when starting the embedded server:
+`-Djava.util.logging.config.file=logging.properties`
+A `logging.properties.template` is stored in the root folder. 
+
+Setting the variable for Tomcat can be done via JNDI.
