@@ -10,5 +10,4 @@
  * [[Logging]]
  * [[Debugging]]
  * [[HTTP API|API]]
- * Design Discussions
-   * [[Generating POJOs from RVL|Discussion of Methods for Generating POJOs from RVL]]
+ * [[Discussions]]
