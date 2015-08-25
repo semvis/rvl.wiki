@@ -4,6 +4,7 @@
   * [[RVL and CSS|Assigning Constant Graphic Values]]
 * [[RVL Tooling|RVL Tooling]]
   * [[Implemented Features|Summary of Already Implemented RVL features]]
+  * [[Installation]]
   * [[RVL Server]]
   * [[AVM]] 
 * For Developers 
