@@ -2,3 +2,7 @@ The Abstract Visual Model (AVM) is an intermediate RDF model that explicitly mod
 
 The AVM may be written as to a file for debugging purposes, see test `TestOGVICProcess#testWriteAVMToFile()`.
 
+## Note on Superroles ##
+To consider also the superroles that graphic objects automatically play (e.g., each object playing the role of a "start node" also plays the role of a "node"), we have to consider triples from the VISO/graphic model. In the current implementation this is not solved by extendeding the AVM and doing RDFS reasoning (this works as well, but currently adds much noise to the AVM). Instead the superroles are queried while doing the a SPARQL query to access the roles. See also AVMUtils#getRolesAsURIForGO.
+Handling superroles allows for using CSS styles on them, for example to set the size of all nodes to some constant value, which is not the task of an RVL mapping (see [[Assigning Constants|Assigning Constant Graphic Values]]).
+
