@@ -1,18 +1,18 @@
 ## Projects Overview ##
 
 * **rvl-vocabulary** (REQUIRED)
-  * The RVL-vocabulary itself as an RDFS/OWL ontology
-  * The RVL-schema in SPIN for constraint checking
+  * The RDFS/OWL Visualisation Language (RVL) itself as an RDFS/OWL ontology
+  * The RVL-schema in [SPIN](http://spinrdf.org/) for constraint checking
 * **rvl-codegen** (REQUIRED)
   * Code generator for creating RVL Java POJOs as wrappers for the RVL (RDFS/OWL classes)
 * **rvl-gen-api** (REQUIRED)
 * **rvl-commons** (REQUIRED)
   * Utils for handling and quering the various RDF graphs
 * **rvl-interpreter** (REQUIRED)
-  * Interpreter for the RDFS/OWL Visualisation Language (RVL)
+  * Java interpreter for RVL
 * **rvl-d3vis** (REQUIRED)
   * Generator for transforming the Abstract Visual Model (AVM) to D3.js-conform JSON
-  * Examples and Tests for the basic RVL features
+  * Examples and tests for the basic RVL features
 * **rvl-example**
   * Additional example files (data and mappings) based on real-life ontologies
 * **rvl-server** (Experimental)
