@@ -1,5 +1,10 @@
+WIP!
 
-## Installation ##
+***
+
+### Getting started with RVL ... ###
+
+### Only required, when developing RVL tooling ... ###
 
 * check out (or fork and checkout) this repository ("rvl").
 * check out the [VISO repository (version for RVL)](https://github.com/viso-ontology/viso-ontology)
