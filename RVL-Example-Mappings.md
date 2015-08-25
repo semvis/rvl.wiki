@@ -1,5 +1,5 @@
 Screenshots of using RVL to create visualizations for a test set of various ontologies.
-[Live (interactive) examples with example RVL code](http://www-st.inf.tu-dresden.de/semvis/blog/?page_id=287) can be found on our blog.
+[Live (interactive) examples with example RVL code](http://www-st.inf.tu-dresden.de/semvis/blog/?page_id=287) can be found on our blog. Also try our [[Demo|http://194.95.145.45/vis/]] (alpha) for experimenting and modifying the examples.
 
 ### Plant Ontology - developsFrom relation ###
 
