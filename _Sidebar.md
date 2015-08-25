@@ -7,7 +7,6 @@
     * [[Debugging]]
     * [[RVL-Server]]
     * [[AVM]]
- * [[Tutorial|Tutorial Workshop RVL]]
 * For Developers 
  * [[API]]
  * Discussion: [[Generating POJOs from RVL|Discussion of Methods for Generating POJOs from RVL]]
