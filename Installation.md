@@ -3,12 +3,12 @@
 #### Prerequisites ####
 * Maven
 * Java 1.7 (code generation will currently fail with Java 1.8)
-* A webserver for the D3-based GUI
+* A webserver for the D3-based GUI (**rvl-d3vis** module)
 * (Tomcat or another web container if you don't want to use the embedded server)
 
 #### Build ####
-* Check out (or fork and checkout) this repository ("rvl").
-* Check out the [VISO repository (version for RVL)](https://github.com/viso-ontology/viso-ontology)
+* Check out (or fork and checkout) the [RVL repository](https://github.com/semvis/rvl/).
+* Check out the [VISO repository](https://github.com/viso-ontology/viso-ontology) (try [this fork](https://github.com/janpolowinski/viso-ontology/tree/builds/unstable) if the latest changes necessary for RVL are not yet in the main repository)
 * Install the viso-ontology to your maven repository (run "mvn install" in the viso-ontology folder)
   * <pre>cd /path/to/your/viso-ontology/
   mvn clean install -DskipTest</pre>
