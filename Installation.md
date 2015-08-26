@@ -44,10 +44,15 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
 
 #### Deploy and Start ####
 
-* Deploy the rvl-server to, e.g., Tomcat:
+* Deploy the rvl-server to, e.g., Tomcat (assuming Tomcat is located at `/Library/Tomcat/`):
   * <pre>export MAVEN_OPTS="-Xmx2048M"
     cd rvl-server
-    mvn war:war</pre>
+    mvn war:war -DskipTests
+    rm /Library/Tomcat/webapps/semvis.war
+    rm -R /Library/Tomcat/webapps/semvis
+    cd target
+    cp -pr semvis.war /Library/Tomcat/webapps 
+</pre>
 * Alternatively, to start the backend with the embedded server:
   * <pre>export MAVEN_OPTS="-Xmx2048M"
     cd rvl-server
