@@ -1,10 +1,6 @@
-WIP!
-
-***
-
 ### Getting started with RVL ... ###
 
-### prerequisites ###
+#### prerequisites ####
 * maven
 * Java 1.7 (code generation will currently fail with Java 1.8)
 * A webserver for the D3-based GUI
@@ -14,7 +10,21 @@ WIP!
 * check out (or fork and checkout) this repository ("rvl").
 * check out the [VISO repository (version for RVL)](https://github.com/viso-ontology/viso-ontology)
 * install the viso-ontology to your maven repository (run "mvn install" in the viso-ontology folder)
-
+  * <pre>cd /path/to/your/viso-ontology/
+  mvn clean install -DskipTest</pre>
+* install the vocabulary and the RVL/VISO API
+  * <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd /path/to/your/rvl/main/folder/
+  cd rvl-vocabulary
+  mvn clean install -DskipTests
+  cd ../rvl-codegen
+  mvn clean install -DskipTests
+  cd ../rvl-gen-api
+  mvn clean install -DskipTests</pre>
+* install the tooling
+  * <pre>cd /path/to/your/rvl/main/folder/
+  export MAVEN_OPTS="-Xmx2048M"
+  mvn clean install -DskipTests</pre>
 * run the tests
  * run all tests in the package org.purl.rvl.example.basic ("rvl-process" module):
 
@@ -23,26 +33,31 @@ WIP!
 
  `cd rvl-example; mvn test` (this will run a set of additional example visualisations)
 
-### configure (optionally) ###
+#### configure (optionally) ####
 
 * Save a "semvis.properties" file to the root of your file system (/semvis.properties) by copying "semvis.properties.template" from the "commons" projects and make it readable.
 
 #### deploy and start ####
 
 * deploy the rvl-server to, e.g., Tomcat:
-  * `cd rvl-server; mvn war:war`
-* alternatively:
-
+  * <pre>export MAVEN_OPTS="-Xmx2048M"
+    cd rvl-server
+    mvn war:war</pre>
+* alternatively, to start the backend with the embedded server:
+  * <pre>export MAVEN_OPTS="-Xmx2048M"
+    cd rvl-server
+    mvn exec:java</pre>
 * Open the d3.js frontend via a webserver e.g., by creating a symlink:
 
 `ln -s /<your-path-to-rvl>/rvl-d3vis/src/main/resources semvis`
   * Also for local tsting the frontend must be accessed from a web server due to access restrictions to local files (e.g. in Firefox), just opening the html files won't work!
 
+***
+
 ### Only required, when changing RVL/VISO or the code generator: ###
-* generate JAVA classes from RVL and VISO by running 
- * VISOapiGenerator and
- * RVLapiGenerator
-* New API-source code will be be generated at "src/main/java/org/purl/rvl/java/gen" in the **rvl-gen-api** module an overwrite the existing code that is under version control
+* generate JAVA classes from RVL and VISO by running VISOapiGenerator and RVLapiGenerator:
+
+* New API-source code will be be generated at "src/main/java/org/purl/rvl/java/gen" in the **rvl-gen-api** module and overwrite the existing code that is under version control
 * Refresh the views of your IDE to show the generated code if necessary
 
 ### Troubleshooting ###
