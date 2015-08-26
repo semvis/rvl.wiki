@@ -12,8 +12,8 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
 * Check out (or fork and checkout) the [RVL repository](https://github.com/semvis/rvl/).
 * Check out the [VISO repository](https://github.com/viso-ontology/viso-ontology) (try [this fork](https://github.com/janpolowinski/viso-ontology/tree/builds/unstable) if the latest changes necessary for RVL are not yet in the main repository)
 * Install the viso-ontology to your maven repository:
-  * <pre>cd /path/to/your/viso-ontology/
-  export MAVEN_OPTS="-Xmx2048M"
+  * <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd /path/to/your/viso-ontology/
   mvn clean install -DskipTest</pre>
 * Install the vocabulary and the RVL/VISO API
   * <pre>export MAVEN_OPTS="-Xmx2048M"
@@ -25,17 +25,17 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
   cd ../rvl-gen-api
   mvn clean install -DskipTests</pre>
 * Install the tooling
-  * <pre>cd /path/to/your/rvl/main/folder/
-  export MAVEN_OPTS="-Xmx2048M"
+  * <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd /path/to/your/rvl/main/folder/
   mvn clean install -DskipTests</pre>
 * Run the tests ...
  * ... all tests in the package org.purl.rvl.example.basic (**rvl-process** module); this will test the basic features of RVL:
- <pre>cd rvl-process
-  export MAVEN_OPTS="-Xmx2048M"
+ <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd rvl-process
   mvn test</pre>
  * ... additional tests in the package org.purl.rvl.example (**rvl-example** module); this will run a set of additional example visualisations:
- <pre>cd rvl-example
-  export MAVEN_OPTS="-Xmx2048M"
+ <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd rvl-example
   mvn test</pre>
 
 #### Configure (optionally) ####
