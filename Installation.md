@@ -73,7 +73,7 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
 ### Troubleshooting ###
 
 * Temporary files are written to the default Java temporary directory (System property "java.io.tmpdir"), which usually should be "$TOMCAT_HOME/temp".
-* Check again if you installed VISO to you maven repository
+* Check again if you installed VISO to your maven repository
 * Make sure the semvis.properties file is readable by Tomcat (if you use this file) 
 
 On errors after generating the RVL/VISO code:
