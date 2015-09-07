@@ -85,3 +85,4 @@ On errors after generating the RVL/VISO code:
 * Using JDK 1.6 errors like unsupported major minor version may occur --> make sure the run-configuration is using JDK 1.7. Maven-update-projects will set the project settings to the settings from the POM! JDK 1.6 may also generate the wrong list class (Imac, lion), though this seems to happen as well for JDK 1.7 sometimes. Manually fixing (see next step and regenerating the RVL code helps somehow)
 * The generated code needed to be fixed manually in older versions, check if similar problems reoccur:
  * The generated class org.purl.rvl.java.gen.rvl.PropertyMapping had to changed to extend org.purl.rvl.java.gen.rvl.Mapping
+* When using (customized) file logging, make sure the folder for the log files exists (currently "log/") 
