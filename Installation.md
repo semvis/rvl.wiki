@@ -86,3 +86,7 @@ On errors after generating the RVL/VISO code:
 * The generated code needed to be fixed manually in older versions, check if similar problems reoccur:
  * The generated class org.purl.rvl.java.gen.rvl.PropertyMapping had to changed to extend org.purl.rvl.java.gen.rvl.Mapping
 * When using (customized) file logging, make sure the folder for the log files exists (currently "log/") 
+
+After adding new Symbols to symbols.svg
+
+- Make sure your browser does not cache an older version of `symbols.svg` by opening the file separately with your browser
