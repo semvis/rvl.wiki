@@ -107,6 +107,22 @@ rvl:subjectFilter " ?s rdfs:subClassOf ?restriction .
 - General limitations:
  - Not applicable to sub-mappings
 
+
+### Handling of Class-Level Relations ###
+Using rvl:inheritedBy (rvl:passBy not yet implemented) mappings can be extended to cover class-level relations such as rvl:domainRange, owl:someValuesFrom or owl:allValuesFrom.
+To allow for a consistent handling of these implicit relations (just like normal properties), currently, an URI is derived from the orginal property following this schema:
+
+* original URI --> \<original URI\>____(\<name of the class restriction\>)
+
+e.g.:
+
+* http://example.com/someProperty --> http://example.com/someProperty____(domain-range)
+
+other values are "class-restriction", "some-values-from", "all-values-from".
+
+As a workaround - as long as we don't provide labels for the generated "properties" - we "decode" the URI to yield a more readable string by replacing "____" by " " (i.e., "4 underscores" by "space").
+
+
 ### Defaults ###
 - A text label is automatically added to all graphic object that represent rdfs:Resources unless they already have some text label
 - (Graphic) nodes representing identical resources are co-highlighted on hovering the mouse over one of the nodes
