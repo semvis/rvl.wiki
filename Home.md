@@ -12,5 +12,5 @@ Get started by watching our videos ([#1](http://www.youtube.com/watch?v=4fpdfeW2
 
 ... then try editing some RVL mappings with our [web demo](http://194.95.145.45/vis/)!
 
-All examples in the WIKI-pages are written in the [Turtle-Serialization](http://www.w3.org/TeamSubmission/turtle/) of RDF.
+All examples in the WIKI-pages are written in the [Turtle serialization](http://www.w3.org/TeamSubmission/turtle/) of RDF.
 
