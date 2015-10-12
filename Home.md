@@ -6,7 +6,11 @@ An [Example of an RVL mapping](http://www-st.inf.tu-dresden.de/semvis/blog/?p=21
 
 We provide a basic [[JAVA-Interpreter and some other tooling for RVL|RVL-Tooling]].
 
-All examples in the WIKI-pages are written in the [Turtle-Serialization](http://www.w3.org/TeamSubmission/turtle/) of RDF.
+Get started by watching our videos ([#1](http://www.youtube.com/watch?v=4fpdfeW2KmA),[#2](http://www.youtube.com/watch?v=0Fcz-wKb4og)) on RVL ...
 
-<!-- Try the [[RVL Demo|http://194.95.145.45/vis/]]! -->
+[![Watch our demo video to get an idea of how to use the RVL demonstrator](http://img.youtube.com/vi/4fpdfeW2KmA/0.jpg)](http://www.youtube.com/watch?v=4fpdfeW2KmA)
+
+... then try editing some RVL mappings with our [web demo](http://194.95.145.45/vis/)!
+
+All examples in the WIKI-pages are written in the [Turtle-Serialization](http://www.w3.org/TeamSubmission/turtle/) of RDF.
 
