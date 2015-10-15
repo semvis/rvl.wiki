@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[RDFS/OWL Visualisation Language (RVL)|Home]]
 * [[RVL Examples|RVL Example Mappings]]
 * [[RVL Vocabulary|RVL Vocabulary]]
   * [[Download]]
