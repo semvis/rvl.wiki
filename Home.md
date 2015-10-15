@@ -1,4 +1,4 @@
-RVL is a declarative RDF-based [[language|RVL-Vocabulary]] to describe visual mappings from RDFS/OWL data to graphic means specified with [VISO](https://github.com/viso-ontology/viso-ontology).
+RVL is a declarative RDF-based [[language|RVL-Vocabulary]] to describe visual mappings from RDFS/OWL data to graphic means specified with [VISO](https://github.com/viso-ontology/viso-ontology/wiki).
 
 ![RVL Overview](http://www-st.inf.tu-dresden.de/semvis/blog/wp-content/uploads/2014/07/rvl_overview1.png)
 
