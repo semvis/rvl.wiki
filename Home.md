@@ -1,10 +1,10 @@
-RVL is a declarative RDF-based [[language|RVL-Vocabulary]] to describe visual mappings from RDFS/OWL data to graphic means specified with the [Visualisation Ontology](https://github.com/viso-ontology/viso-ontology/wiki) (VISO).
+The [RDFS/OWL Visualization Language](http://purl.org/rvl/) (RVL) is a declarative RDF-based language to describe visual mappings from RDFS/OWL data to graphic means specified with the [Visualisation Ontology](https://github.com/viso-ontology/viso-ontology/wiki) (VISO).
 
 ![RVL Overview](http://www-st.inf.tu-dresden.de/semvis/blog/wp-content/uploads/2014/07/rvl_overview1.png)
 
 An [Example of an RVL mapping](http://www-st.inf.tu-dresden.de/semvis/blog/?p=219) can be found on our blog, where you can also read more about the [idea of RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190).
 
-We provide a basic [[JAVA-Interpreter and some other tooling for RVL|RVL-Tooling]].
+In this repository we provide the RVL [[vocabulary files|RVL-Vocabulary]], a basic JAVA-Interpreter and some other [[tooling for RVL|RVL-Tooling]].
 
 Get started by watching our videos ([#1](http://www.youtube.com/watch?v=4fpdfeW2KmA),[#2](http://www.youtube.com/watch?v=0Fcz-wKb4og)) on RVL ...
 
