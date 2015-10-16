@@ -1,4 +1,5 @@
-In order to learn about what features of RVL have been implemented in the current prototype, look at the mapping files in the tutorial project especially in the folder "***.../tutorial/templates***". More examples can be found in the ***org.purl.rvl.example*** project.
+In order to learn about what [features of RVL](http://purl.org/rvl/) have been implemented in the current prototype, look at the mapping examples in the [***rvl-example***](https://github.com/semvis/rvl/tree/builds/unstable/rvl-example/src/test/java/org/purl/rvl/example) module and the test cases in the [***rvl-process***](https://github.com/semvis/rvl/tree/builds/unstable/rvl-process/src/test/java/org/purl/rvl/interpreter/test) project or browse the examples in our [demonstrator](http://purl.org/rvl/demo).
+<!--look at the mapping files in the tutorial project especially in the folder "***.../tutorial/templates***". -->
 
 The following presents a (possibly not complete) overview on the implemented features:
 
