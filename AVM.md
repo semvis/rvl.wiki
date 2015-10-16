@@ -4,7 +4,7 @@ An example of an AVM representing an *Undirected Linking* relation is given belo
 
 ![Example of an AVM](http://www-st.inf.tu-dresden.de/semvis/ontologies/rvl/img/avm_linking_undirected.png)
 
-The AVM may be written as to a file for debugging purposes, see test `TestOGVICProcess#testWriteAVMToFile()`.
+The AVM may be written to a file for debugging purposes, see test `TestOGVICProcess#testWriteAVMToFile()`.
 
 ## Note on Superroles ##
 To consider also the superroles that graphic objects automatically play (e.g., each object playing the role of a "start node" also plays the role of a "node"), we have to consider triples from the VISO/graphic model. In the current implementation this is not solved by extendeding the AVM and doing RDFS reasoning (this works as well, but currently adds much noise to the AVM). Instead the superroles are queried while doing the a SPARQL query to access the roles. See also AVMUtils#getRolesAsURIForGO.
