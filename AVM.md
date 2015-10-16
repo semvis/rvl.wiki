@@ -1,5 +1,9 @@
 The Abstract Visual Model (AVM) is an intermediate RDF model that explicitly models graphic relations and roles of graphic objects.
 
+An example of an AVM representing an "Undirected Linking" relation is given below. Two *graphic objects* are linked with each other via a third graphic object, playing the *role* of a *connector*:
+
+![Example of an AVM](http://www-st.inf.tu-dresden.de/semvis/ontologies/rvl/img/avm_linking_undirected.png)
+
 The AVM may be written as to a file for debugging purposes, see test `TestOGVICProcess#testWriteAVMToFile()`.
 
 ## Note on Superroles ##
