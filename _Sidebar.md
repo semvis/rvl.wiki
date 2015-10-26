@@ -3,6 +3,7 @@
 * [[RVL Vocabulary|RVL Vocabulary]]
   * [[Download]]
   * [[RVL and CSS|Assigning Constant Graphic Values]]
+  * [[Schema]]
 * [[RVL Tooling|RVL Tooling]]
   * [[Implemented Features|Summary of Already Implemented RVL features]]
   * [[Installation]]
