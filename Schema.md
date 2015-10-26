@@ -1,0 +1,3 @@
+An extended schema for the RVL language given as SPIN-constraints (http://purl.org/rvl/spin-constraints/) can be found  at <a href="https://github.com/janpolowinski/rvl/blob/builds/unstable/rvl-vocabulary/src/main/resources/rvl-schema-in-spin.ttl">http://purl.org/rvl/spin-constraints/</a>.
+
+See also <a href="http://www-st.inf.tu-dresden.de/semvis/blog/?p=332">this blog post</a> explaining our decision for SPIN.
