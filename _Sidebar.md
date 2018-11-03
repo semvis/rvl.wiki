@@ -13,4 +13,5 @@
  * [[Logging]]
  * [[Debugging]]
  * [[HTTP API|API]]
+ * [[IDE]]
  * [[Discussions]]
