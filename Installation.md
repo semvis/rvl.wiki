@@ -12,7 +12,7 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
 * Check out (or fork and checkout) the [RVL repository](https://github.com/semvis/rvl/).
 * Check out the [VISO repository](https://github.com/viso-ontology/viso-ontology) (try [this fork](https://github.com/janpolowinski/viso-ontology/tree/builds/unstable) if the latest changes necessary for RVL are not yet in the main repository)
 * Install the viso-ontology to your maven repository:
-  * <pre>export MAVEN_OPTS="-Xmx2048M"
+  <pre>export MAVEN_OPTS="-Xmx2048M"
   cd /path/to/your/viso-ontology/
   mvn clean install -DskipTest</pre>
 * Install the vocabulary and the RVL/VISO API
