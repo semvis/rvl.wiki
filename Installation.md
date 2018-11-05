@@ -16,7 +16,7 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
   cd /path/to/your/viso-ontology/
   mvn clean install -DskipTest</pre>
 * Install the vocabulary and the RVL/VISO API
-  * <pre>export MAVEN_OPTS="-Xmx2048M"
+  <pre>export MAVEN_OPTS="-Xmx2048M"
   cd /path/to/your/rvl/main/folder/
   cd rvl-vocabulary
   mvn clean install -DskipTests
@@ -25,16 +25,16 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
   cd ../rvl-gen-api
   mvn clean install -DskipTests</pre>
 * Install the tooling
-  * <pre>export MAVEN_OPTS="-Xmx2048M"
+  <pre>export MAVEN_OPTS="-Xmx2048M"
   cd /path/to/your/rvl/main/folder/
   mvn clean install -DskipTests</pre>
 * Run the tests ...
  * ... all tests in the package org.purl.rvl.example.basic (**rvl-process** module); this will test the basic features of RVL:
- <pre>export MAVEN_OPTS="-Xmx2048M"
+  <pre>export MAVEN_OPTS="-Xmx2048M"
   cd rvl-process
   mvn test</pre>
  * ... additional tests in the package org.purl.rvl.example (**rvl-example** module); this will run a set of additional example visualisations:
- <pre>export MAVEN_OPTS="-Xmx2048M"
+  <pre>export MAVEN_OPTS="-Xmx2048M"
   cd rvl-example
   mvn test</pre>
 
@@ -45,18 +45,17 @@ _Scripts for doing most of the tasks below can be found in the **scripts** folde
 #### Deploy and Start ####
 
 * Deploy the rvl-server to, e.g., Tomcat (assuming Tomcat is located at `/Library/Tomcat/`):
-  * <pre>export MAVEN_OPTS="-Xmx2048M"
-    cd rvl-server
-    mvn war:war -DskipTests
-    rm /Library/Tomcat/webapps/semvis.war
-    rm -R /Library/Tomcat/webapps/semvis
-    cd target
-    cp -pr semvis.war /Library/Tomcat/webapps 
-</pre>
+  <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd rvl-server
+  mvn war:war -DskipTests
+  rm /Library/Tomcat/webapps/semvis.war
+  rm -R /Library/Tomcat/webapps/semvis
+  cd target
+  cp -pr semvis.war /Library/Tomcat/webapps</pre>
 * Alternatively, to start the backend with the embedded server:
-  * <pre>export MAVEN_OPTS="-Xmx2048M"
-    cd rvl-server
-    mvn exec:java</pre>
+  <pre>export MAVEN_OPTS="-Xmx2048M"
+  cd rvl-server
+  mvn exec:java</pre>
 * Open the d3.js frontend via a webserver e.g., by creating a symlink:
 
 `ln -s /<your-path-to-rvl>/rvl-d3vis/src/main/resources semvis`
