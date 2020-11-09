@@ -1,5 +1,7 @@
 The [RDFS/OWL Visualization Language](http://purl.org/rvl/) (RVL) is a declarative RDF-based language to describe visual mappings from RDFS/OWL data to graphic means specified with the [Visualisation Ontology](https://github.com/viso-ontology/viso-ontology/wiki) (VISO).
 
+[DEMO](http://purl.org/rvl/demo)
+
 ![RVL Overview](http://www-st.inf.tu-dresden.de/semvis/blog/wp-content/uploads/2014/07/rvl_overview1.png)
 
 An [Example of an RVL mapping](http://www-st.inf.tu-dresden.de/semvis/blog/?p=219) can be found on our blog, where you can also read more about the [idea of RVL](http://www-st.inf.tu-dresden.de/semvis/blog/?p=190).
